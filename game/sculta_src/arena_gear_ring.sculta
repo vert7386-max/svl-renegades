@@ -1,0 +1,9 @@
+﻿def ring(n, r, z=0) = [(r * cos(2 * pi * i / n), r * sin(2 * pi * i / n), z) for i in range(n)]
+_cutout = cyl(0.32, 1.0, segs=20)
+outer_gear = gear(28, module=0.22, h=0.28, bore=1.95, z0=0)
+  | cut(_cutout, at=ring(8, 2.48, 0.14))
+  | mat("obsidian_steel", color=(0.14, 0.16, 0.21), metallic=0.88, roughness=0.32)
+neon_rim = pipe(2.02, 1.88, 0.30, segs=48, z0=-0.01)
+  | mat("glitch_neon", color=(0.05, 0.92, 0.62), metallic=0.3, roughness=0.2, emissive=(0.05, 0.95, 0.65), emissive_strength=1.8)
+inner_gear = gear(16, module=0.14, h=0.22, bore=0.45, z0=0.03)
+  | mat("brass_bronze", color=(0.68, 0.54, 0.28), metallic=0.88, roughness=0.3)

@@ -1,0 +1,49 @@
+# WAVE 5 BOSS: Nightshade Siphon Lord (夜影虹吸领主) — Gothic Clocktower Lord
+# Z-up, FRONT = -Y. Height ~4.4m, floats.
+
+core = icosphere(1.0, subdiv=1) | scale(1.0, 1.0, 1.15) | move(0, 0, 2.1) | flat()
+  | mat("lord_obsidian", color=(0.14, 0.04, 0.12), metallic=0.7, roughness=0.25, emissive=(0.6, 0.04, 0.18), emissive_strength=0.8)
+
+lower_spike = cone(0.05, 0.75, 1.35, z0=0.5)
+  | mat("lord_obsidian", color=(0.14, 0.04, 0.12), metallic=0.7, roughness=0.25, emissive=(0.6, 0.04, 0.18), emissive_strength=0.8)
+
+_tick = box(0.05, 0.05, 0.13)
+clock_face = cyl(0.62, 0.08, segs=40, axis=y, at=(0, -1.0, 2.12))
+  | mat("bone_ivory", color=(0.92, 0.86, 0.74), metallic=0.2, roughness=0.4, emissive=(0.4, 0.3, 0.18), emissive_strength=0.5)
+clock_ring = pipe(0.68, 0.6, 0.1, segs=40) | rot(90, 0, 0) | move(0, -1.02, 2.12)
+  | add([_tick | rot(0, 30 * i, 0) | move(0.5 * sin(2 * pi * i / 12), -1.05, 2.12 + 0.5 * cos(2 * pi * i / 12)) for i in range(12)])
+  | mat("royal_gold", color=(0.95, 0.74, 0.3), metallic=0.95, roughness=0.2, emissive=(0.5, 0.32, 0.08), emissive_strength=0.6)
+clock_hands = box(0.05, 0.04, 0.46, at=(0, -1.07, 2.3))
+  | add(box(0.34, 0.04, 0.05, at=(0.15, -1.07, 2.12)))
+  | mat("blood_eye", color=(1.0, 0.18, 0.3), metallic=0.1, roughness=0.2, emissive=(1.0, 0.12, 0.25), emissive_strength=3.0)
+  | pivot((0, -1.07, 2.12))
+
+eye = sphere(0.2, segs=20) | move(0, -0.66, 2.98)
+  | mat("blood_eye", color=(1.0, 0.18, 0.3), metallic=0.1, roughness=0.2, emissive=(1.0, 0.12, 0.25), emissive_strength=3.0)
+pupil = box(0.05, 0.06, 0.26, at=(0, -0.86, 2.98))
+  | mat("void_black", color=(0.01, 0.01, 0.02), metallic=0.0, roughness=0.9)
+
+crown_band = torus(0.6, 0.07, segs=40, rings=10) | move(0, 0, 3.12)
+  | mat("royal_gold", color=(0.95, 0.74, 0.3), metallic=0.95, roughness=0.2, emissive=(0.5, 0.32, 0.08), emissive_strength=0.6)
+crown_spikes = [cone(0.1, 0.01, 0.55 + 0.25 * (i % 2), z0=3.12, at=(0.6 * cos(2 * pi * i / 8), 0.6 * sin(2 * pi * i / 8), 0)) for i in range(8)]
+  | add(cone(0.14, 0.01, 1.0, z0=3.1))
+  | mat("royal_gold", color=(0.95, 0.74, 0.3), metallic=0.95, roughness=0.2, emissive=(0.5, 0.32, 0.08), emissive_strength=0.6)
+
+halo_a = torus(2.05, 0.08, segs=56, rings=8) | move(0, 0, 2.2)
+  | mat("blood_eye", color=(1.0, 0.18, 0.3), metallic=0.1, roughness=0.2, emissive=(1.0, 0.12, 0.25), emissive_strength=3.0)
+  | pivot("center")
+halo_b = gear(30, module=0.12, h=0.1, bore=1.55) | rot(90, 0, 0) | move(0, 0.75, 2.45)
+  | mat("violet_gear", color=(0.55, 0.25, 0.85), metallic=0.8, roughness=0.25, emissive=(0.5, 0.18, 0.9), emissive_strength=1.4)
+  | pivot("center")
+
+_wing_pts = [(0.7, 2.2), (1.3, 3.2), (2.2, 4.1), (2.7, 4.3), (2.45, 3.4), (2.25, 3.6), (2.0, 2.7), (1.75, 2.95), (1.5, 2.1), (1.2, 2.3), (0.85, 1.6)]
+wings = extrude2d(_wing_pts, -0.03, 0.03) | rot(90, 0, 0) | move(0, 0.45, 0) | rot(0, 0, 22) | mirror(x)
+  | mat("lord_membrane", color=(0.28, 0.03, 0.14), metallic=0.25, roughness=0.4, emissive=(0.65, 0.04, 0.2), emissive_strength=0.9)
+  | pivot("center")
+
+arms = tube([(0.85, 0.0, 2.45), (1.35, -0.25, 1.9), (1.4, -0.5, 1.25)], r=0.12) | mirror(x)
+  | mat("lord_obsidian", color=(0.14, 0.04, 0.12), metallic=0.7, roughness=0.25, emissive=(0.6, 0.04, 0.18), emissive_strength=0.8)
+claws = [cone(0.006, 0.07, 0.45, z0=0.72, at=(1.4 + 0.1 * (i - 1), -0.52, 0)) for i in range(3)]
+  | add(sphere(0.19, segs=16, at=(1.4, -0.5, 1.2)))
+  | mirror(x)
+  | mat("royal_gold", color=(0.95, 0.74, 0.3), metallic=0.95, roughness=0.2, emissive=(0.5, 0.32, 0.08), emissive_strength=0.6)

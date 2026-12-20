@@ -1,0 +1,4 @@
+﻿xp_gear = gear(10, module=0.065, h=0.09, bore=0.11, z0=0)
+  | mat("glitch_xp", color=(0.15, 0.95, 0.68), metallic=0.65, roughness=0.18, emissive=(0.12, 0.98, 0.62), emissive_strength=2.2)
+core_gem = icosphere(0.12, subdiv=1, at=(0, 0, 0.045))
+  | mat("pink_core", color=(0.95, 0.42, 0.66), metallic=0.2, roughness=0.15, emissive=(0.95, 0.38, 0.65), emissive_strength=2.0)

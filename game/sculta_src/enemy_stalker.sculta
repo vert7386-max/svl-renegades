@@ -1,0 +1,28 @@
+﻿# Nightshade Clockwork Stalker (澶滃奖鍙戞潯娼滆鑰? 鈥?fast melee swarm
+# Z-up, FRONT = -Y (maps to glTF +Z, the direction enemies face in game). Height ~1.6m, floats.
+
+body = icosphere(0.42, subdiv=1) | scale(1.0, 0.9, 1.35) | move(0, 0, 0.95) | flat()
+  | mat("shade_obsidian", color=(0.17, 0.07, 0.24), metallic=0.55, roughness=0.3, emissive=(0.34, 0.06, 0.52), emissive_strength=0.7)
+
+eye = sphere(0.12, segs=20) | move(0, -0.33, 1.04)
+  | mat("blood_eye", color=(1.0, 0.18, 0.3), metallic=0.1, roughness=0.2, emissive=(1.0, 0.12, 0.25), emissive_strength=3.0)
+
+eye_ring = torus(0.17, 0.028, segs=28, rings=8) | rot(90, 0, 0) | move(0, -0.31, 1.04)
+  | mat("aged_brass", color=(0.8, 0.6, 0.28), metallic=0.9, roughness=0.3)
+
+gear_ring = gear(18, module=0.065, h=0.06, bore=0.44) | move(0, 0, 0.72)
+  | mat("aged_brass", color=(0.8, 0.6, 0.28), metallic=0.9, roughness=0.3)
+  | pivot("center")
+
+_wing_pts = [(0.30, 0.95), (0.60, 1.28), (0.95, 1.44), (0.88, 1.14), (0.78, 1.20), (0.70, 0.94), (0.58, 1.02), (0.50, 0.80), (0.36, 0.84)]
+wings = extrude2d(_wing_pts, -0.015, 0.015) | rot(90, 0, 0) | move(0, 0.12, 0) | rot(0, 0, 20) | mirror(x)
+  | mat("shade_membrane", color=(0.26, 0.05, 0.2), metallic=0.2, roughness=0.45, emissive=(0.55, 0.05, 0.25), emissive_strength=0.8)
+  | pivot("center")
+
+tail = cone(0.01, 0.2, 0.55, z0=0.2)
+  | mat("shade_obsidian", color=(0.17, 0.07, 0.24), metallic=0.55, roughness=0.3, emissive=(0.34, 0.06, 0.52), emissive_strength=0.7)
+
+_horn = cone(0.065, 0.006, 0.34) | rot(-28, 18, 0)
+horns = _horn | move(0.17, 0.08, 1.5) | mirror(x)
+  | mat("aged_brass", color=(0.8, 0.6, 0.28), metallic=0.9, roughness=0.3)
+

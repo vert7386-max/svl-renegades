@@ -1,0 +1,49 @@
+﻿# S.V.L NO.01 Skyler — Glitch Tailor Scissor (Half-open cyber shear blade)
+# Built centered at grip origin (0,0,0), blades extending along +Z (glTF +Y)
+
+# Twin tapered cyber scissor blades using clean 2D extruded profiles
+_blade_profile = [
+  (-0.022, 0.06),
+  ( 0.030, 0.06),
+  ( 0.042, 0.24),
+  ( 0.022, 0.44),
+  ( 0.000, 0.56),
+  (-0.016, 0.42),
+  (-0.026, 0.22)
+]
+_edge_profile = [
+  ( 0.018, 0.14),
+  ( 0.036, 0.24),
+  ( 0.020, 0.44),
+  ( 0.002, 0.55),
+  (-0.002, 0.43),
+  ( 0.010, 0.24)
+]
+
+# Right blade (tilted +11 deg in X-Z plane)
+blade_a = extrude2d(_blade_profile, -0.008, 0.008) | rot(90, 0, 0) | rot(0, 10, 0) | move(0, 0.009, 0)
+  | mat("gunmetal_steel", color=(0.14, 0.16, 0.20), metallic=0.88, roughness=0.26)
+edge_a = extrude2d(_edge_profile, -0.0095, 0.0095) | rot(90, 0, 0) | rot(0, 10, 0) | move(0, 0.009, 0)
+  | mat("glitch_green", color=(0.05, 0.96, 0.68), metallic=0.2, roughness=0.18, emissive=(0.02, 0.95, 0.65), emissive_strength=2.2)
+
+# Left blade (mirrored, tilted -10 deg for iconic open tailor-scissor silhouette!)
+blade_b = extrude2d(_blade_profile, -0.008, 0.008) | mirror(x) | rot(90, 0, 0) | rot(0, -10, 0) | move(0, -0.009, 0)
+  | mat("gunmetal_steel", color=(0.14, 0.16, 0.20), metallic=0.88, roughness=0.26)
+edge_b = extrude2d(_edge_profile, -0.0095, 0.0095) | mirror(x) | rot(90, 0, 0) | rot(0, -10, 0) | move(0, -0.009, 0)
+  | mat("acid_lime", color=(0.66, 0.96, 0.26), metallic=0.2, roughness=0.18, emissive=(0.55, 0.96, 0.20), emissive_strength=2.2)
+
+# Central chrome pivot screw & neon collar
+pivot = cyl(0.024, 0.044, segs=24, axis=y, at=(0, 0, 0.135))
+  | mat("chrome_pivot", color=(0.86, 0.90, 0.94), metallic=0.95, roughness=0.16)
+
+# Tang shanks connecting pivot to twin ergonomic finger loops
+shank_a = box(0.022, 0.014, 0.11, at=(0.022, 0.009, 0.035)) | rot(0, -16, 0)
+  | mat("dark_handle", color=(0.10, 0.11, 0.14), metallic=0.72, roughness=0.34)
+shank_b = box(0.022, 0.014, 0.11, at=(-0.022, -0.009, 0.035)) | rot(0, 16, 0)
+  | mat("dark_handle", color=(0.10, 0.11, 0.14), metallic=0.72, roughness=0.34)
+
+# Twin ergonomic finger rings (one neon-green, one hot-magenta matching Skyler's sleeve/waist stripes!)
+ring_a = torus(0.048, 0.011, segs=28, rings=14) | rot(90, 0, 0) | move(0.060, 0.009, -0.042)
+  | mat("handle_green", color=(0.06, 0.88, 0.62), metallic=0.45, roughness=0.30, emissive=(0.02, 0.72, 0.50), emissive_strength=1.1)
+ring_b = torus(0.048, 0.011, segs=28, rings=14) | rot(90, 0, 0) | move(-0.060, -0.009, -0.042)
+  | mat("handle_pink", color=(0.93, 0.42, 0.65), metallic=0.45, roughness=0.30, emissive=(0.78, 0.25, 0.52), emissive_strength=1.0)

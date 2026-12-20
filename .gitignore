@@ -1,0 +1,16 @@
+# Dependencies & build outputs
+**/node_modules/
+game/dist/
+desktop/app-dist/
+desktop/release/
+**/.vercel/
+
+# Large intermediate backups & archives (exceed GitHub size budgets cleanly)
+*.zip
+characters/*/glb/*_backup.glb
+characters/*/mixamo/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.log

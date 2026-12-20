@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVL // 秩序外叛逃 Out of Order Renegades — 官方乐队官网 & 3D 动作游戏</title>
+  <link rel="stylesheet" href="/src/style.css" />
+  <link rel="stylesheet" href="/src/site/site.css" />
+</head>
+<body class="mode-site" data-svl-theme="all">
+  <div id="band-site"></div>
+  <div id="game-root">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Title / Start Overlay -->
+    <div id="title-overlay" class="overlay active">
+      <div class="title-card">
+        <div class="title-badge">LAYER 01 // ROOFTOP RAIN × EVERNIGHT CLOCKWORK RIFT</div>
+        <h1 class="title-main">
+          <span class="c-green">S</span><span class="c-dot">.</span><span class="c-blue">V</span><span class="c-dot">.</span><span class="c-pink">L</span>
+          <span class="title-sub-cn">秩序外叛逃</span>
+        </h1>
+        <p class="title-quote">“我们的叛逃，不是打破世界，而是在世界的裂缝里，种出带刺的花。”</p>
+
+        <div class="trio-preview-row">
+          <div class="trio-chip" data-char="luna">
+            <img src="/portraits/luna.jpg" alt="Luna" />
+            <div>
+              <strong class="c-pink">[1] LUNA 露娜</strong>
+              <span>LM-07 拳击连击 · 绷带冲击波</span>
+            </div>
+          </div>
+          <div class="trio-chip" data-char="skyler">
+            <img src="/portraits/skyler.jpg" alt="Skyler" />
+            <div>
+              <strong class="c-green">[2] SKYLER 斯凯勒</strong>
+              <span>赛博电吉他音刃 · SKY 相机定格</span>
+            </div>
+          </div>
+          <div class="trio-chip" data-char="velvet">
+            <img src="/portraits/velvet.jpg" alt="Velvet" />
+            <div>
+              <strong class="c-blue">[3] VELVET 薇洛蒂</strong>
+              <span>137 星轨蝴蝶弹幕 · 星星贴纸瞬移</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls-strip">
+          <span><kbd>WASD</kbd> 移动</span>
+          <span><kbd>鼠标拖拽</kbd> 滑动视角</span>
+          <span><kbd>滚轮</kbd> 缩放拉近</span>
+          <span><kbd>SPACE</kbd> 冲刺闪避</span>
+          <span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 切人连携技</span>
+          <span><kbd>E</kbd> 专属主动技</span>
+          <span><kbd>Q</kbd> 三人同台合奏大招</span>
+        </div>
+
+        <div class="stage-selector-row">
+          <button class="stage-pick-btn active" data-stage="1" id="pick-stage-1">LAYER 01 · 暴雨霓虹天台</button>
+          <button class="stage-pick-btn" data-stage="2" id="pick-stage-2">LAYER 02 · 倒悬齿轮圣所</button>
+        </div>
+
+        <div class="title-actions">
+          <button id="btn-start" class="btn-primary">进入第一层 · 开始演出战斗</button>
+          <button id="btn-open-glb-title" class="btn-secondary">导入自制 3D 角色 (.glb)</button>
+          <button id="btn-back-site-title" class="btn-return-site">← 返回乐队官网</button>
+        </div>
+        <div class="model-sync-hint" id="model-sync-hint">
+          正在检测 characters/*/glb/ 自动模型槽位...
+        </div>
+      </div>
+    </div>
+
+    <!-- Top-Left & Top-Right Battle HUD -->
+    <div id="hud" class="hud hidden">
+      <div class="hud-top">
+        <div class="hud-status-panel">
+          <div class="stage-tag">
+            <span id="phase-pill" class="phase-pill">现实天台 · 暴雨夜</span>
+            <span id="wave-label">WAVE 1 / 5</span>
+            <span id="timer-label">00:00</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">HP</span>
+            <div class="bar-track"><div id="hp-fill" class="bar-fill hp"></div></div>
+            <span id="hp-text" class="bar-val">120 / 120</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">LV <b id="lv-num">1</b></span>
+            <div class="bar-track"><div id="xp-fill" class="bar-fill xp"></div></div>
+            <span id="kill-text" class="bar-val">击破 0</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">共振 [Q]</span>
+            <div class="bar-track"><div id="ult-fill" class="bar-fill ult"></div></div>
+            <span id="ult-text" class="bar-val">0%</span>
+          </div>
+        </div>
+
+        <div class="hud-top-right">
+          <button id="btn-back-site-hud" class="hud-btn" title="暂停并返回《SVL 秩序外叛逃》官方乐队网站">🏠 官网</button>
+          <button id="btn-stage-switch" class="hud-btn" title="切换第一层天台 / 第二层永夜圣所">⛪ 前往第二关</button>
+          <button id="btn-cam-reset" class="hud-btn" title="重置视角 (按 R 或双击空白处)">🎥 重置视角</button>
+          <button id="btn-bgm" class="hud-btn" title="开关 SVL 摇滚 BGM">♪ BGM: 开</button>
+          <button id="btn-glb-panel" class="hud-btn" title="加载或拖入你的 Tripo3D/混元3D 角色 .glb">📦 角色模型 (.glb)</button>
+          <button id="btn-rift-toggle" class="hud-btn" title="手动预览 180° 永夜镇裂隙氛围">☾ 永夜滤镜</button>
+        </div>
+      </div>
+
+      <!-- Boss Bar -->
+      <div id="boss-bar-wrap" class="boss-bar-wrap hidden">
+        <div id="boss-title" class="boss-title">BOSS // 夜影虹吸领主 · 永夜守卫</div>
+        <div class="boss-track"><div id="boss-hp-fill" class="boss-fill"></div></div>
+      </div>
+
+      <!-- Extreme Dodge Bullet-Time Edge Vignette Flash -->
+      <div id="dodge-flash" class="dodge-flash hidden"></div>
+
+      <!-- Swap-Strike & Trio Encore Cinematic Banner -->
+      <div id="combo-banner" class="combo-banner hidden">
+        <div id="combo-title" class="combo-title">⚡ 连携登场</div>
+        <div id="combo-sub" class="combo-sub"></div>
+      </div>
+
+      <!-- DMC/ZZZ-Style Combat Rank & Combo Meter -->
+      <div id="style-meter" class="style-meter hidden">
+        <div class="style-head">
+          <div id="style-rank" class="style-rank">C</div>
+          <div class="style-info">
+            <div id="style-hits" class="style-hits">0 HIT</div>
+            <div id="style-title" class="style-title">CHAOTIC</div>
+          </div>
+        </div>
+        <div class="style-track"><div id="style-fill" class="style-fill"></div></div>
+        <div id="style-perks" class="style-perks">暴击 +3% · 充能 ×1.05</div>
+      </div>
+
+      <!-- Bottom Trio Switcher & Active Skill Bar -->
+      <div class="hud-bottom">
+        <div class="trio-dock">
+          <button class="member-slot active" data-char="luna" id="slot-luna">
+            <span class="slot-key">1</span>
+            <span class="slot-assist-tag">⚡连携</span>
+            <img src="/portraits/luna.jpg" alt="Luna" />
+            <div class="slot-meta">
+              <div class="slot-name c-pink">LUNA</div>
+              <div class="slot-role">拳击爆发</div>
+            </div>
+            <div class="slot-cd" id="cd-luna"></div>
+          </button>
+
+          <button class="member-slot" data-char="skyler" id="slot-skyler">
+            <span class="slot-key">2</span>
+            <span class="slot-assist-tag">⚡连携</span>
+            <img src="/portraits/skyler.jpg" alt="Skyler" />
+            <div class="slot-meta">
+              <div class="slot-name c-green">SKYLER</div>
+              <div class="slot-role">电吉他音浪</div>
+            </div>
+            <div class="slot-cd" id="cd-skyler"></div>
+          </button>
+
+          <button class="member-slot" data-char="velvet" id="slot-velvet">
+            <span class="slot-key">3</span>
+            <span class="slot-assist-tag">⚡连携</span>
+            <img src="/portraits/velvet.jpg" alt="Velvet" />
+            <div class="slot-meta">
+              <div class="slot-name c-blue">VELVET</div>
+              <div class="slot-role">蝴蝶弹幕</div>
+            </div>
+            <div class="slot-cd" id="cd-velvet"></div>
+          </button>
+        </div>
+
+        <div class="skill-dock">
+          <div class="skill-chip" id="skill-dash">
+            <kbd>SPACE</kbd>
+            <span>冲刺</span>
+            <div class="skill-cd-bar" id="bar-dash"></div>
+          </div>
+          <div class="skill-chip" id="skill-active">
+            <kbd>E</kbd>
+            <span id="skill-active-name">绷带冲击波</span>
+            <div class="skill-cd-bar" id="bar-active"></div>
+          </div>
+          <div class="skill-chip ult-chip" id="skill-ult">
+            <kbd>Q</kbd>
+            <span>三重共振</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Quote Toast -->
+      <div id="quote-toast" class="quote-toast hidden"></div>
+    </div>
+
+    <!-- Level-Up 3-Choice Roguelike Card Modal -->
+    <div id="upgrade-overlay" class="overlay">
+      <div class="upgrade-modal">
+        <div class="upgrade-header">
+          <span class="upgrade-tag">RESONANCE UPGRADE // 选择 1 项裂隙强化</span>
+          <h2>信念共振升级 · LV <span id="upgrade-lv">2</span></h2>
+        </div>
+        <div id="upgrade-cards" class="upgrade-cards"></div>
+      </div>
+    </div>
+
+    <!-- Custom 3D GLB Character Drop-in Modal -->
+    <div id="glb-overlay" class="overlay">
+      <div class="glb-modal">
+        <div class="glb-header">
+          <div>
+            <div class="upgrade-tag">LIVE 3D ASSET LOADER // 即时加载你的 Tripo3D / 混元 3D 角色</div>
+            <h2>S.V.L 角色模型槽位 (.glb)</h2>
+          </div>
+          <button id="btn-close-glb" class="hud-btn">✕ 关闭</button>
+        </div>
+        <p class="glb-desc">
+          已支持<strong>单文件绑骨 <code>.glb</code></strong> 与 <strong>Mixamo 多动作 <code>.fbx</code>（可一次多选 <code>idle.fbx + run.fbx + attack.fbx</code>）</strong>！直接放进 <code>characters/01_skyler|02_luna|03_velvet/glb/</code> 会自动加载，也可点下方按钮立即多选测试。
+        </p>
+        <div class="glb-slots">
+          <div class="glb-slot-card">
+            <img src="/portraits/luna.jpg" alt="Luna" />
+            <div class="glb-slot-info">
+              <strong class="c-pink">NO.02 LUNA 露娜</strong>
+              <span id="glb-status-luna" class="glb-status">内置风格化替身（待导入）</span>
+            </div>
+            <label class="btn-secondary glb-pick">
+              选择 .glb / .fbx
+              <input type="file" accept=".glb,.gltf,.fbx" multiple data-char="luna" class="glb-file-input" hidden />
+            </label>
+          </div>
+          <div class="glb-slot-card">
+            <img src="/portraits/skyler.jpg" alt="Skyler" />
+            <div class="glb-slot-info">
+              <strong class="c-green">NO.01 SKYLER 斯凯勒</strong>
+              <span id="glb-status-skyler" class="glb-status">内置风格化替身（待导入）</span>
+            </div>
+            <label class="btn-secondary glb-pick">
+              选择 .glb / .fbx
+              <input type="file" accept=".glb,.gltf,.fbx" multiple data-char="skyler" class="glb-file-input" hidden />
+            </label>
+          </div>
+          <div class="glb-slot-card">
+            <img src="/portraits/velvet.jpg" alt="Velvet" />
+            <div class="glb-slot-info">
+              <strong class="c-blue">NO.03 VELVET 薇洛蒂</strong>
+              <span id="glb-status-velvet" class="glb-status">内置风格化替身（待导入）</span>
+            </div>
+            <label class="btn-secondary glb-pick">
+              选择 .glb / .fbx
+              <input type="file" accept=".glb,.gltf,.fbx" multiple data-char="velvet" class="glb-file-input" hidden />
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- End / Victory / Defeat Overlay -->
+    <div id="end-overlay" class="overlay">
+      <div class="title-card end-card">
+        <div id="end-badge" class="title-badge">STAGE CLEAR // 永夜裂隙已稳定</div>
+        <h2 id="end-title" class="end-title">第一层通关！</h2>
+        <p id="end-summary" class="title-quote"></p>
+        <div class="title-actions">
+          <button id="btn-next-stage" class="btn-primary hidden">继续深入第二层 · 倒悬齿轮圣所 →</button>
+          <button id="btn-restart" class="btn-primary">再来一局</button>
+          <button id="btn-end-glb" class="btn-secondary">换装 3D 角色 (.glb)</button>
+          <button id="btn-back-site-end" class="btn-return-site">← 返回乐队官网</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Damage Numbers Layer -->
+    <div id="dmg-layer"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
