@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+	<title>SVL // 秩序外叛逃 · 六境漫游</title>
+	<style>
+		* { box-sizing: border-box; }
+		html, body, #canvas {
+			margin: 0;
+			padding: 0;
+			border: 0;
+			width: 100%;
+			height: 100%;
+		}
+		body {
+			color: #f6efe2;
+			background: radial-gradient(circle at 18% 20%, rgba(242,168,61,0.12), transparent 40%),
+			            radial-gradient(circle at 84% 28%, rgba(61,173,240,0.13), transparent 42%),
+			            radial-gradient(circle at 50% 90%, rgba(219,82,112,0.10), transparent 46%),
+			            #090d16;
+			overflow: hidden;
+			font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+			touch-action: none;
+		}
+		#canvas {
+			display: block;
+			margin: 0 auto;
+			outline: none;
+		}
+		#status {
+			position: fixed;
+			inset: 0;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			gap: 16px;
+			padding: 24px;
+			background: radial-gradient(circle at 20% 20%, rgba(242,168,61,0.14), transparent 42%),
+			            radial-gradient(circle at 82% 26%, rgba(61,173,240,0.15), transparent 42%),
+			            radial-gradient(circle at 50% 88%, rgba(219,82,112,0.12), transparent 48%),
+			            #0a0f1a;
+			z-index: 10;
+			transition: opacity 0.45s ease;
+		}
+		#status.hidden {
+			opacity: 0;
+			pointer-events: none;
+		}
+		.eyebrow {
+			font-size: 12px;
+			letter-spacing: 0.22em;
+			color: rgba(245, 199, 102, 0.88);
+			text-transform: uppercase;
+		}
+		.title {
+			font-size: clamp(26px, 4vw, 42px);
+			font-weight: 700;
+			letter-spacing: 0.06em;
+			color: #fcf5e6;
+			text-shadow: 0 6px 32px rgba(245, 199, 102, 0.22);
+		}
+		.subtitle {
+			font-size: 14px;
+			color: rgba(196, 212, 232, 0.88);
+			text-align: center;
+			max-width: 560px;
+			line-height: 1.6;
+		}
+		.chips {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+			gap: 8px;
+			max-width: 680px;
+			margin-top: 4px;
+		}
+		.chip {
+			padding: 5px 12px;
+			border-radius: 999px;
+			font-size: 12px;
+			color: rgba(235, 240, 248, 0.86);
+			background: rgba(255, 255, 255, 0.06);
+			border: 1px solid rgba(255, 255, 255, 0.14);
+		}
+		.bar-wrap {
+			width: min(440px, 84vw);
+			height: 10px;
+			border-radius: 999px;
+			background: rgba(255, 255, 255, 0.10);
+			border: 1px solid rgba(245, 199, 102, 0.30);
+			overflow: hidden;
+			margin-top: 6px;
+		}
+		.bar-fill {
+			height: 100%;
+			width: 4%;
+			border-radius: 999px;
+			background: linear-gradient(90deg, #f5b942, #5ad2f4, #e86b86);
+			background-size: 200% 100%;
+			transition: width 0.18s ease;
+		}
+		#status-text {
+			font-size: 13px;
+			color: rgba(245, 215, 138, 0.92);
+			font-variant-numeric: tabular-nums;
+		}
+		#status-notice {
+			display: none;
+			max-width: 520px;
+			padding: 12px 16px;
+			border-radius: 12px;
+			background: rgba(155, 36, 48, 0.32);
+			border: 1px solid rgba(255, 120, 120, 0.55);
+			color: #ffd7d7;
+			font-size: 13px;
+			line-height: 1.5;
+			text-align: center;
+		}
+		.tips {
+			margin-top: 8px;
+			font-size: 12px;
+			color: rgba(156, 174, 198, 0.72);
+			text-align: center;
+		}
+		#fullscreen-btn {
+			position: fixed;
+			right: 14px;
+			bottom: 14px;
+			z-index: 5;
+			padding: 6px 12px;
+			border-radius: 999px;
+			border: 1px solid rgba(245, 199, 102, 0.35);
+			background: rgba(12, 16, 26, 0.55);
+			color: rgba(246, 239, 226, 0.82);
+			font-size: 12px;
+			cursor: pointer;
+			backdrop-filter: blur(6px);
+			opacity: 0.55;
+			transition: opacity 0.2s ease;
+		}
+		#fullscreen-btn:hover {
+			opacity: 1;
+		}
+	</style>
+	$GODOT_HEAD_INCLUDE
+</head>
+<body>
+	<canvas id="canvas">您的浏览器不支持 HTML5 Canvas，请使用新版 Chrome / Edge 打开。</canvas>
+
+	<div id="status">
+		<div class="eyebrow">Out of Order Renegades // SVL</div>
+		<div class="title">秩序外叛逃 · 六境漫游</div>
+		<div class="subtitle">六座独立 3D 微世界，六种截然不同的玩法。<br>首次打开需要下载 3D 资源包，请稍候片刻（建议使用电脑端 Chrome / Edge）。</div>
+		<div class="chips">
+			<span class="chip">琉璃沙海 · 光束解谜</span>
+			<span class="chip">绯红庄园 · 捉迷藏</span>
+			<span class="chip">渊蓝温室 · 迷你潜艇</span>
+			<span class="chip">枕河灯巷 · 烤串摊主</span>
+			<span class="chip">椰风白湾 · 汽艇竞速</span>
+			<span class="chip">云巅雪境 · 三线滑雪</span>
+		</div>
+		<div class="bar-wrap"><div class="bar-fill" id="bar-fill"></div></div>
+		<div id="status-text">正在初始化 3D 引擎…</div>
+		<div id="status-notice"></div>
+		<div class="tips">WASD 移动 · 右键拖拽视角 · Tab 切换主角 · 传送亭 E 换图 · M 音效 · B 音乐</div>
+	</div>
+
+	<button id="fullscreen-btn" type="button" title="切换全屏">全屏</button>
+
+	<script src="$GODOT_URL"></script>
+	<script>
+		const GODOT_CONFIG = $GODOT_CONFIG;
+		const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
+		const engine = new Engine(GODOT_CONFIG);
+
+		(function () {
+			const statusOverlay = document.getElementById('status');
+			const barFill = document.getElementById('bar-fill');
+			const statusText = document.getElementById('status-text');
+			const statusNotice = document.getElementById('status-notice');
+			const fsBtn = document.getElementById('fullscreen-btn');
+
+			fsBtn.addEventListener('click', () => {
+				if (!document.fullscreenElement) {
+					document.documentElement.requestFullscreen().catch(() => {});
+				} else {
+					document.exitFullscreen().catch(() => {});
+				}
+			});
+
+			function showError(msg) {
+				statusNotice.style.display = 'block';
+				statusNotice.textContent = msg;
+				statusText.textContent = '加载中断';
+				barFill.style.background = '#e05252';
+			}
+
+			const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+			if (missing.length !== 0) {
+				showError('当前浏览器缺少运行所需特性（WebGL 2 / WASM）：' + missing.join(', ') + '。请使用最新版 Chrome / Edge / Firefox 打开。');
+				return;
+			}
+
+			engine.startGame({
+				onProgress: function (current, total) {
+					if (current > 0 && total > 0) {
+						const pct = Math.min(100, Math.round((current / total) * 100));
+						barFill.style.width = Math.max(5, pct) + '%';
+						const cMB = (current / (1024 * 1024)).toFixed(1);
+						const tMB = (total / (1024 * 1024)).toFixed(1);
+						statusText.textContent = `正在加载世界资源… ${pct}%  (${cMB} / ${tMB} MB)`;
+					} else {
+						statusText.textContent = '正在启动 3D 场景…';
+						barFill.style.width = '92%';
+					}
+				},
+			}).then(() => {
+				barFill.style.width = '100%';
+				statusText.textContent = '就绪，欢迎出发！';
+				setTimeout(() => {
+					statusOverlay.classList.add('hidden');
+					setTimeout(() => { statusOverlay.style.display = 'none'; }, 500);
+				}, 180);
+			}, (err) => {
+				console.error(err);
+				showError('启动失败：' + (err && err.message ? err.message : String(err)) + '。可尝试刷新页面或更换电脑版 Chrome/Edge。');
+			});
+		}());
+	</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="SVL // 秩序外叛逃"
+config/description="跨次元少女乐队企划《秩序外叛逃 Out of Order Renegades》3D 动作肉鸽 Godot 4 工程"
+run/main_scene="res://scenes/HubLanding.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.png"
+
+[autoload]
+
+WorldHub="*res://scripts/WorldHub.gd"
+SteamManager="*res://scripts/SteamManager.gd"
+
+[display]
+
+window/size/viewport_width=1360
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/NotoSansSC-Regular.otf"
+
+[rendering]
+
+renderer/rendering_method.web="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size=2048
+anti_aliasing/quality/msaa_3d=1
+
+[layer_names]
+
+3d_physics/layer_8="billiards_layer"

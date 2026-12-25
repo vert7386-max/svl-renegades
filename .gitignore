@@ -14,3 +14,5 @@ characters/*/mixamo/
 .DS_Store
 Thumbs.db
 *.log
+godot4/.godot/
+godot4/web_export/

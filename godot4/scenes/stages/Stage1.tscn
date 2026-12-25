@@ -1,0 +1,3102 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/StageLayout.gd" id="1_oping"]
+[ext_resource type="Script" path="res://scripts/StageProp.gd" id="2_7xfyl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_btcqy"]
+albedo_color = Color(0.047058824, 0.06666667, 0.11372549, 1)
+metallic = 0.25
+roughness = 0.1
+
+[sub_resource type="BoxMesh" id="BoxMesh_p0t3n"]
+size = Vector3(46, 0.6, 34)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2sadn"]
+albedo_color = Color(0.0627451, 0.08627451, 0.16470589, 1)
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_bol2i"]
+size = Vector3(46, 1, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_apyld"]
+size = Vector3(46, 1, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_br0ip"]
+size = Vector3(0.6, 1, 34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_popwr"]
+size = Vector3(0.6, 1, 34)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bplcq"]
+shading_mode = 0
+albedo_color = Color(0.225, 0.2325, 0.25, 0.25)
+
+[sub_resource type="BoxMesh" id="BoxMesh_35ens"]
+size = Vector3(40, 0.01, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wnhgq"]
+size = Vector3(0.12, 0.01, 28)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fexw7"]
+shading_mode = 0
+albedo_color = Color(0.315, 0.3255, 0.35, 0.35)
+
+[sub_resource type="TorusMesh" id="TorusMesh_857fn"]
+inner_radius = 7.94
+outer_radius = 8.06
+ring_segments = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hekxi"]
+shading_mode = 0
+albedo_color = Color(0.315, 0.3255, 0.35, 0.35)
+
+[sub_resource type="TorusMesh" id="TorusMesh_1iiot"]
+inner_radius = 11.94
+outer_radius = 12.06
+ring_segments = 8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o7d5r"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_ypxvo"]
+size = Vector3(6.0244007, 37.496834, 6.0244007)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y6eui"]
+shading_mode = 0
+albedo_color = Color(1.3398895, 0.6331967, 0.94414157, 1.4416533)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3dbus"]
+size = Vector3(0.12, 0.65652186, 4.8195205)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gdrcp"]
+shading_mode = 0
+albedo_color = Color(0.20002982, 0.4407437, 0.83402264, 0.8645357)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pvhwm"]
+size = Vector3(0.12, 0.57152253, 4.8195205)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eiqr2"]
+shading_mode = 0
+albedo_color = Color(1.805649, 0.8533025, 1.272335, 1.9427869)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4i3dy"]
+size = Vector3(0.12, 1.0485479, 4.8195205)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c01mf"]
+shading_mode = 0
+albedo_color = Color(1.6572546, 0.7831752, 1.1677701, 1.7831221)
+
+[sub_resource type="BoxMesh" id="BoxMesh_olooy"]
+size = Vector3(0.12, 1.2388439, 4.8195205)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dbm0l"]
+shading_mode = 0
+albedo_color = Color(0.93814933, 0.4746589, 1.3793029, 1.4239767)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ove0h"]
+size = Vector3(0.12, 0.9262743, 4.8195205)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rjeeb"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_cfxco"]
+size = Vector3(5.005641, 35.094696, 5.005641)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n43xi"]
+shading_mode = 0
+albedo_color = Color(0.3775976, 0.8319948, 1.5743899, 1.6319896)
+
+[sub_resource type="BoxMesh" id="BoxMesh_aml3b"]
+size = Vector3(0.12, 0.6944083, 4.004513)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i3q3t"]
+shading_mode = 0
+albedo_color = Color(0, 1.4549812, 1.0627689, 1.6131313)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l1ef1"]
+size = Vector3(0.12, 1.1262949, 4.004513)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yrjqi"]
+shading_mode = 0
+albedo_color = Color(0.6690895, 0.3385274, 0.9837208, 1.0155822)
+
+[sub_resource type="BoxMesh" id="BoxMesh_513kv"]
+size = Vector3(0.12, 1.312053, 4.004513)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6a0v6"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_pxsxn"]
+size = Vector3(5.730442, 39.392895, 5.730442)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b12to"]
+shading_mode = 0
+albedo_color = Color(0.84441495, 0.39904842, 0.5950097, 0.9085477)
+
+[sub_resource type="BoxMesh" id="BoxMesh_eqg3w"]
+size = Vector3(0.12, 0.8819488, 4.5843534)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4tjhy"]
+shading_mode = 0
+albedo_color = Color(0.8294929, 0.4196839, 1.219552, 1.2590517)
+
+[sub_resource type="BoxMesh" id="BoxMesh_depr2"]
+size = Vector3(0.12, 1.0231975, 4.5843534)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kxkk0"]
+shading_mode = 0
+albedo_color = Color(0.29486406, 0.6497005, 1.2294333, 1.2744125)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dmdnw"]
+size = Vector3(0.12, 0.5385836, 4.5843534)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_61ltm"]
+shading_mode = 0
+albedo_color = Color(0, 0.8524387, 0.62265086, 0.94509506)
+
+[sub_resource type="BoxMesh" id="BoxMesh_agqrb"]
+size = Vector3(0.12, 1.1587381, 4.5843534)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a7yni"]
+shading_mode = 0
+albedo_color = Color(0.260795, 0.57463306, 1.0873826, 1.1271648)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k5nwk"]
+size = Vector3(0.12, 0.75147885, 4.5843534)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lieqa"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_aehv3"]
+size = Vector3(6.566404, 21.147017, 6.566404)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gr8qo"]
+shading_mode = 0
+albedo_color = Color(0, 1.5396081, 1.1245834, 1.7069569)
+
+[sub_resource type="BoxMesh" id="BoxMesh_r02m1"]
+size = Vector3(0.12, 0.8305551, 5.2531233)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ievqf"]
+shading_mode = 0
+albedo_color = Color(1.140701, 0.5390655, 0.80378515, 1.2273365)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4g37u"]
+size = Vector3(0.12, 0.86930335, 5.2531233)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sbfav"]
+shading_mode = 0
+albedo_color = Color(0.40469632, 0.8917038, 1.6873778, 1.7491112)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kjpmp"]
+size = Vector3(0.12, 1.2641153, 5.2531233)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0x6l8"]
+shading_mode = 0
+albedo_color = Color(1.0683804, 0.5405496, 1.5707734, 1.6216487)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5ppgy"]
+size = Vector3(0.12, 1.017364, 5.2531233)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jhppr"]
+shading_mode = 0
+albedo_color = Color(0, 1.6705726, 1.2202444, 1.8521566)
+
+[sub_resource type="BoxMesh" id="BoxMesh_53j10"]
+size = Vector3(0.12, 0.60586303, 5.2531233)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3pq35"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_ogu1l"]
+size = Vector3(7.2515774, 32.770344, 7.2515774)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dgbrq"]
+shading_mode = 0
+albedo_color = Color(0.8535525, 0.43185693, 1.2549254, 1.2955707)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dvyyd"]
+size = Vector3(0.12, 0.938601, 5.801262)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3s4nb"]
+shading_mode = 0
+albedo_color = Color(0.40478683, 0.8919032, 1.6877552, 1.7495024)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xwv1h"]
+size = Vector3(0.12, 0.75576377, 5.801262)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3gkp8"]
+shading_mode = 0
+albedo_color = Color(0.38015914, 0.83763885, 1.5850703, 1.6430607)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mygjj"]
+size = Vector3(0.12, 1.2785406, 5.801262)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4gcci"]
+shading_mode = 0
+albedo_color = Color(0.29552495, 0.6511567, 1.2321888, 1.2772689)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i3eu4"]
+size = Vector3(0.12, 1.255558, 5.801262)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m1gnn"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_p6rov"]
+size = Vector3(4.348125, 33.303253, 4.348125)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nejyr"]
+shading_mode = 0
+albedo_color = Color(0.86004597, 0.40643522, 0.60602397, 0.9253659)
+
+[sub_resource type="BoxMesh" id="BoxMesh_agphp"]
+size = Vector3(0.12, 1.1987445, 3.4785)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xgwbv"]
+shading_mode = 0
+albedo_color = Color(0, 1.2153361, 0.8877238, 1.3474379)
+
+[sub_resource type="BoxMesh" id="BoxMesh_an87t"]
+size = Vector3(0.12, 1.1889869, 3.4785)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m4av8"]
+shading_mode = 0
+albedo_color = Color(1.311803, 0.6637098, 1.9286625, 1.9911294)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vyrqc"]
+size = Vector3(0.12, 1.1060247, 3.4785)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r1rb2"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_7db1a"]
+size = Vector3(4.048784, 14.669445, 4.048784)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3fd0o"]
+shading_mode = 0
+albedo_color = Color(0, 1.1990918, 0.87585837, 1.3294278)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7uwne"]
+size = Vector3(0.12, 1.2560046, 3.239027)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4v2x1"]
+shading_mode = 0
+albedo_color = Color(0.80794305, 0.38181275, 0.56931007, 0.8693058)
+
+[sub_resource type="BoxMesh" id="BoxMesh_iacrn"]
+size = Vector3(0.12, 0.6306238, 3.239027)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_usp5r"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_kw0r3"]
+size = Vector3(6.394887, 21.106739, 6.394887)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7tbwp"]
+shading_mode = 0
+albedo_color = Color(1.7792944, 0.84084797, 1.2537644, 1.9144306)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nngem"]
+size = Vector3(0.12, 0.52685004, 5.1159096)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pcp5y"]
+shading_mode = 0
+albedo_color = Color(0.32600635, 0.7183191, 1.3592807, 1.4090105)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pevwd"]
+size = Vector3(0.12, 0.7828582, 5.1159096)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gnril"]
+shading_mode = 0
+albedo_color = Color(0.5874928, 0.29724342, 0.86375433, 0.8917302)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1tmvx"]
+size = Vector3(0.12, 1.1456946, 5.1159096)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_skow4"]
+shading_mode = 0
+albedo_color = Color(1.108103, 0.56064737, 1.6291752, 1.681942)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oyxw7"]
+size = Vector3(0.12, 0.6124868, 5.1159096)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dm85g"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_6o2ob"]
+size = Vector3(4.3437543, 40.60549, 4.3437543)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0n8kp"]
+shading_mode = 0
+albedo_color = Color(0, 0.94228727, 0.6882794, 1.0447098)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xgfdf"]
+size = Vector3(0.12, 0.88537776, 3.4750035)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m1yht"]
+shading_mode = 0
+albedo_color = Color(0, 1.2216145, 0.8923097, 1.3543986)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bsqg8"]
+size = Vector3(0.12, 0.90622306, 3.4750035)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dqopg"]
+shading_mode = 0
+albedo_color = Color(0.7502865, 0.35456577, 0.5286829, 0.8072703)
+
+[sub_resource type="BoxMesh" id="BoxMesh_powph"]
+size = Vector3(0.12, 0.58534, 3.4750035)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iag3f"]
+shading_mode = 0
+albedo_color = Color(0.20895575, 0.460411, 0.87123924, 0.90311384)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2ty5l"]
+size = Vector3(0.12, 0.7126901, 3.4750035)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_55f4v"]
+shading_mode = 0
+albedo_color = Color(0, 1.093515, 0.79874146, 1.2123754)
+
+[sub_resource type="BoxMesh" id="BoxMesh_fg6ao"]
+size = Vector3(0.12, 0.9554663, 3.4750035)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gighc"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_x73p7"]
+size = Vector3(4.9478354, 31.741367, 4.9478354)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qb6jh"]
+shading_mode = 0
+albedo_color = Color(0.8600895, 0.4351643, 1.2645363, 1.3054929)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gy4jy"]
+size = Vector3(0.12, 1.0340708, 3.9582684)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8sk63"]
+shading_mode = 0
+albedo_color = Color(1.337867, 0.63224095, 0.9427165, 1.4394772)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yg165"]
+size = Vector3(0.12, 0.9357197, 3.9582684)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3xf7s"]
+shading_mode = 0
+albedo_color = Color(1.2230713, 0.61881584, 1.798206, 1.8564475)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qd8gs"]
+size = Vector3(0.12, 0.5675763, 3.9582684)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hkb8l"]
+shading_mode = 0
+albedo_color = Color(0.29048127, 0.6400435, 1.2111592, 1.2554699)
+
+[sub_resource type="BoxMesh" id="BoxMesh_uyp6a"]
+size = Vector3(0.12, 0.7510468, 3.9582684)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ip8ju"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_33o58"]
+size = Vector3(4.711268, 39.3044, 4.711268)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3i7yx"]
+shading_mode = 0
+albedo_color = Color(0.96317285, 0.4873196, 1.4160933, 1.4619588)
+
+[sub_resource type="BoxMesh" id="BoxMesh_f270e"]
+size = Vector3(0.12, 1.387817, 3.7690144)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ebuni"]
+shading_mode = 0
+albedo_color = Color(1.2444557, 0.58809716, 0.87689495, 1.3389713)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ati30"]
+size = Vector3(0.12, 1.1458519, 3.7690144)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_slq8e"]
+shading_mode = 0
+albedo_color = Color(0.20502886, 0.4517585, 0.8548661, 0.88614166)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8jt06"]
+size = Vector3(0.12, 0.732725, 3.7690144)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4a34k"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_1v14y"]
+size = Vector3(6.0472965, 21.377052, 6.0472965)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vn2ds"]
+shading_mode = 0
+albedo_color = Color(0, 1.7866195, 1.3050091, 1.9808173)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1viab"]
+size = Vector3(0.12, 0.7124762, 4.837837)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0k5ry"]
+shading_mode = 0
+albedo_color = Color(0, 1.7948798, 1.3110427, 1.9899755)
+
+[sub_resource type="BoxMesh" id="BoxMesh_uys0x"]
+size = Vector3(0.12, 0.9890866, 4.837837)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ve6jc"]
+shading_mode = 0
+albedo_color = Color(0.20579413, 0.45344472, 0.85805684, 0.8894492)
+
+[sub_resource type="BoxMesh" id="BoxMesh_15aa7"]
+size = Vector3(0.12, 0.66308224, 4.837837)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_45k5g"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_oaulb"]
+size = Vector3(4.8553433, 42.075123, 4.8553433)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gfhtu"]
+shading_mode = 0
+albedo_color = Color(0.37965325, 0.8365241, 1.582961, 1.6408741)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tusrj"]
+size = Vector3(0.12, 0.691528, 3.8842747)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0edau"]
+shading_mode = 0
+albedo_color = Color(0.84740275, 0.4004604, 0.59711504, 0.9117625)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7vr1i"]
+size = Vector3(0.12, 0.7876614, 3.8842747)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yjkrl"]
+shading_mode = 0
+albedo_color = Color(0.9979842, 0.47162122, 0.7032209, 1.0737804)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7f771"]
+size = Vector3(0.12, 0.68773925, 3.8842747)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5jxnv"]
+shading_mode = 0
+albedo_color = Color(1.201231, 0.6077657, 1.7660955, 1.823297)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qy10o"]
+size = Vector3(0.12, 1.2318621, 3.8842747)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8grsq"]
+shading_mode = 0
+albedo_color = Color(0, 1.1578697, 0.84574836, 1.2837251)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hsllc"]
+size = Vector3(0.12, 1.1964347, 3.8842747)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r8wsb"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_d7j2l"]
+size = Vector3(6.6650505, 16.707684, 6.6650505)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6lmrl"]
+shading_mode = 0
+albedo_color = Color(0, 1.3010398, 0.9503248, 1.4424572)
+
+[sub_resource type="BoxMesh" id="BoxMesh_46sqm"]
+size = Vector3(0.12, 1.3716071, 5.3320403)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tlo3s"]
+shading_mode = 0
+albedo_color = Color(0, 1.2572123, 0.91831166, 1.3938658)
+
+[sub_resource type="BoxMesh" id="BoxMesh_urd63"]
+size = Vector3(0.12, 1.1297462, 5.3320403)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0edqy"]
+shading_mode = 0
+albedo_color = Color(1.471943, 0.69560176, 1.037192, 1.5837362)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4yyre"]
+size = Vector3(0.12, 1.3671781, 5.3320403)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6rn2g"]
+shading_mode = 0
+albedo_color = Color(0.43364778, 0.9554952, 1.8080907, 1.8742404)
+
+[sub_resource type="BoxMesh" id="BoxMesh_g0ivl"]
+size = Vector3(0.12, 0.90367454, 5.3320403)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ayehe"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_wwug0"]
+size = Vector3(4.3886476, 34.964325, 4.3886476)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8w70s"]
+shading_mode = 0
+albedo_color = Color(0, 1.7252403, 1.2601756, 1.9127665)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qctpi"]
+size = Vector3(0.12, 0.90280133, 3.5109181)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7jk8g"]
+shading_mode = 0
+albedo_color = Color(0, 0.8985519, 0.65633357, 0.9962205)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xkls6"]
+size = Vector3(0.12, 0.7702442, 3.5109181)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sj0od"]
+shading_mode = 0
+albedo_color = Color(0, 1.3407184, 0.97930735, 1.4864486)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kjhmu"]
+size = Vector3(0.12, 0.9573079, 3.5109181)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjwoj"]
+shading_mode = 0
+albedo_color = Color(1.1668593, 0.59037524, 1.7155609, 1.7711257)
+
+[sub_resource type="BoxMesh" id="BoxMesh_l44vo"]
+size = Vector3(0.12, 0.87276685, 3.5109181)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sgd4o"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_ymclf"]
+size = Vector3(6.7586975, 42.245506, 6.7586975)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ivs5"]
+shading_mode = 0
+albedo_color = Color(0.40849614, 0.90007627, 1.7032212, 1.7655342)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wjf24"]
+size = Vector3(0.12, 1.3774922, 5.406958)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p621q"]
+shading_mode = 0
+albedo_color = Color(1.2211117, 0.6178243, 1.7953248, 1.853473)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1yyxp"]
+size = Vector3(0.12, 1.1130462, 5.406958)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rowcc"]
+shading_mode = 0
+albedo_color = Color(1.5901587, 0.7514674, 1.1204916, 1.7109302)
+
+[sub_resource type="BoxMesh" id="BoxMesh_j14cp"]
+size = Vector3(0.12, 1.386344, 5.406958)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xq7gl"]
+shading_mode = 0
+albedo_color = Color(0, 1.7191166, 1.2557025, 1.905977)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6vj1x"]
+size = Vector3(0.12, 1.3675554, 5.406958)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3rfxq"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_pqrhq"]
+size = Vector3(4.2068863, 35.672462, 4.2068863)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3mcux"]
+shading_mode = 0
+albedo_color = Color(1.2722229, 0.60121924, 0.89646083, 1.3688474)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mn0c8"]
+size = Vector3(0.12, 0.5292517, 3.365509)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_76ap7"]
+shading_mode = 0
+albedo_color = Color(0.95035446, 0.4808341, 1.3972473, 1.4425023)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lvicu"]
+size = Vector3(0.12, 1.3471868, 3.365509)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mc1dv"]
+shading_mode = 0
+albedo_color = Color(0.32225168, 0.7100461, 1.3436257, 1.3927827)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wuafx"]
+size = Vector3(0.12, 0.9231242, 3.365509)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_axwe7"]
+shading_mode = 0
+albedo_color = Color(1.1029915, 0.5212449, 0.7772134, 1.1867629)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ehbog"]
+size = Vector3(0.12, 1.2020383, 3.365509)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lsfuw"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_jk6ip"]
+size = Vector3(5.672412, 19.109901, 5.672412)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lebjy"]
+shading_mode = 0
+albedo_color = Color(0.3435523, 0.7569797, 1.4324384, 1.4848447)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m6m8d"]
+size = Vector3(0.12, 0.83028257, 4.5379295)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c6t7i"]
+shading_mode = 0
+albedo_color = Color(1.6229708, 0.76697356, 1.1436124, 1.7462344)
+
+[sub_resource type="BoxMesh" id="BoxMesh_uwriy"]
+size = Vector3(0.12, 1.2627366, 4.5379295)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2jqw"]
+shading_mode = 0
+albedo_color = Color(1.0828322, 0.5117182, 0.7630084, 1.1650727)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wdr4a"]
+size = Vector3(0.12, 0.54799193, 4.5379295)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4jwhj"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_v3hwp"]
+size = Vector3(6.077287, 20.587801, 6.077287)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h03qp"]
+shading_mode = 0
+albedo_color = Color(1.0443339, 0.52838326, 1.5354195, 1.5851496)
+
+[sub_resource type="BoxMesh" id="BoxMesh_44a2n"]
+size = Vector3(0.12, 1.0130749, 4.8618298)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_su5o5"]
+shading_mode = 0
+albedo_color = Color(1.7529709, 0.8284082, 1.2352158, 1.8861079)
+
+[sub_resource type="BoxMesh" id="BoxMesh_t6slh"]
+size = Vector3(0.12, 1.2719706, 4.8618298)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xwn7a"]
+shading_mode = 0
+albedo_color = Color(0, 0.76504195, 0.5588133, 0.84819865)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oe1r5"]
+size = Vector3(0.12, 1.3631489, 4.8618298)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l4j8p"]
+shading_mode = 0
+albedo_color = Color(1.5826476, 0.74791783, 1.115199, 1.7028487)
+
+[sub_resource type="BoxMesh" id="BoxMesh_q0y8s"]
+size = Vector3(0.12, 1.3415918, 4.8618298)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m1f0m"]
+shading_mode = 0
+albedo_color = Color(1.4665643, 0.6930599, 1.0334018, 1.5779489)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nyg7d"]
+size = Vector3(0.12, 1.3481941, 4.8618298)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4eirp"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_j06pm"]
+size = Vector3(4.11864, 39.069557, 4.11864)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wejmi"]
+shading_mode = 0
+albedo_color = Color(0.6283509, 0.31791562, 0.9238254, 0.95374686)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wpq4j"]
+size = Vector3(0.12, 0.6632265, 3.2949119)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ixpl"]
+shading_mode = 0
+albedo_color = Color(0.7811883, 0.3952441, 1.1485327, 1.1857322)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cw58a"]
+size = Vector3(0.12, 1.030844, 3.2949119)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_81trd"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_iypc2"]
+size = Vector3(6.741212, 35.00566, 6.741212)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eyde6"]
+shading_mode = 0
+albedo_color = Color(0.41218653, 0.90820765, 1.7186083, 1.7814841)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0t2ct"]
+size = Vector3(0.12, 0.51525414, 5.3929696)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gp48s"]
+shading_mode = 0
+albedo_color = Color(0, 1.2376057, 0.90399027, 1.372128)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n4h2c"]
+size = Vector3(0.12, 0.58818984, 5.3929696)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qpoei"]
+shading_mode = 0
+albedo_color = Color(0.24633858, 0.5427799, 1.0271066, 1.0646837)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2llxe"]
+size = Vector3(0.12, 0.8351922, 5.3929696)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r612p"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_npatv"]
+size = Vector3(5.20125, 25.695808, 5.20125)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bwlhs"]
+shading_mode = 0
+albedo_color = Color(0, 0.9468978, 0.6916471, 1.0498215)
+
+[sub_resource type="BoxMesh" id="BoxMesh_djb7q"]
+size = Vector3(0.12, 0.7004009, 4.1610003)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vyr0g"]
+shading_mode = 0
+albedo_color = Color(0.8263795, 0.41810867, 1.2149746, 1.254326)
+
+[sub_resource type="BoxMesh" id="BoxMesh_anslr"]
+size = Vector3(0.12, 0.86031485, 4.1610003)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ks1m"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_ptmus"]
+size = Vector3(4.186775, 15.614353, 4.186775)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iedtm"]
+shading_mode = 0
+albedo_color = Color(1.2860096, 0.6077345, 0.90617555, 1.3836812)
+
+[sub_resource type="BoxMesh" id="BoxMesh_top5n"]
+size = Vector3(0.12, 1.2714309, 3.34942)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g52yf"]
+shading_mode = 0
+albedo_color = Color(0, 1.1754192, 0.85856706, 1.3031821)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ha6vu"]
+size = Vector3(0.12, 1.1719557, 3.34942)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3xwch"]
+shading_mode = 0
+albedo_color = Color(1.7731041, 0.8379226, 1.2494024, 1.9077702)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1ns66"]
+size = Vector3(0.12, 0.9151486, 3.34942)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0w21p"]
+shading_mode = 0
+albedo_color = Color(0.1967575, 0.4335335, 0.8203787, 0.8503926)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6llxs"]
+size = Vector3(0.12, 0.7234334, 3.34942)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xghve"]
+shading_mode = 0
+albedo_color = Color(0, 1.6700764, 1.2198819, 1.8516064)
+
+[sub_resource type="BoxMesh" id="BoxMesh_o1d3n"]
+size = Vector3(0.12, 1.3333644, 3.34942)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sdydo"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_gfb6s"]
+size = Vector3(5.9899178, 20.34748, 5.9899178)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qm1bo"]
+shading_mode = 0
+albedo_color = Color(1.1486222, 0.58114815, 1.688748, 1.7434443)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xehwl"]
+size = Vector3(0.12, 0.57190436, 4.791934)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jcy61"]
+shading_mode = 0
+albedo_color = Color(0, 0.7961111, 0.58150727, 0.8826449)
+
+[sub_resource type="BoxMesh" id="BoxMesh_t3m8t"]
+size = Vector3(0.12, 0.6609036, 4.791934)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fl0o6"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_6sk8m"]
+size = Vector3(3.9893394, 40.019733, 3.9893394)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82lkq"]
+shading_mode = 0
+albedo_color = Color(0.6865075, 0.3473401, 1.0093294, 1.0420203)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5vq2m"]
+size = Vector3(0.12, 1.2663338, 3.1914716)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jecgr"]
+shading_mode = 0
+albedo_color = Color(0.3412064, 0.7518107, 1.4226571, 1.4747056)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bc52x"]
+size = Vector3(0.12, 0.8330039, 3.1914716)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_co01m"]
+shading_mode = 0
+albedo_color = Color(1.2185512, 0.5758554, 0.8586415, 1.3110993)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8krvw"]
+size = Vector3(0.12, 1.3712027, 3.1914716)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_beywn"]
+shading_mode = 0
+albedo_color = Color(0, 1.3016018, 0.9507352, 1.4430802)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1mdue"]
+size = Vector3(0.12, 1.0097866, 3.1914716)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0up0l"]
+shading_mode = 0
+albedo_color = Color(1.390256, 0.65699863, 0.9796319, 1.4958451)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yq6kn"]
+size = Vector3(0.12, 1.3839135, 3.1914716)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n2j02"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_wggt1"]
+size = Vector3(6.6606197, 43.232346, 6.6606197)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2j4wq"]
+shading_mode = 0
+albedo_color = Color(0.8666273, 0.43847212, 1.2741483, 1.3154163)
+
+[sub_resource type="BoxMesh" id="BoxMesh_udtxs"]
+size = Vector3(0.12, 1.0516101, 5.328496)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vulth"]
+shading_mode = 0
+albedo_color = Color(0, 0.784635, 0.5731247, 0.86992145)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bknfp"]
+size = Vector3(0.12, 1.1837938, 5.328496)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k4g4m"]
+shading_mode = 0
+albedo_color = Color(0.94016874, 0.4756806, 1.3822719, 1.4270418)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xpm2m"]
+size = Vector3(0.12, 0.54046196, 5.328496)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sd3ho"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_pcfcp"]
+size = Vector3(5.7612343, 43.942444, 5.7612343)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_264xo"]
+shading_mode = 0
+albedo_color = Color(0.9510605, 0.4494463, 0.67015654, 1.0232929)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0m8be"]
+size = Vector3(0.12, 0.7671306, 4.6089873)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0xqbb"]
+shading_mode = 0
+albedo_color = Color(0.3849614, 0.84822005, 1.6050932, 1.6638162)
+
+[sub_resource type="BoxMesh" id="BoxMesh_054ca"]
+size = Vector3(0.12, 0.7883315, 4.6089873)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s203d"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_evixr"]
+size = Vector3(3.947754, 36.916836, 3.947754)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qt7xi"]
+shading_mode = 0
+albedo_color = Color(0.9602326, 0.4537808, 0.6766196, 1.0331616)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xj3nn"]
+size = Vector3(0.12, 1.3171755, 3.1582031)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cxjad"]
+shading_mode = 0
+albedo_color = Color(0.2641113, 0.58194023, 1.1012099, 1.1414981)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2t5qd"]
+size = Vector3(0.12, 0.86717623, 3.1582031)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ygoqq"]
+shading_mode = 0
+albedo_color = Color(0.42509875, 0.9366583, 1.7724457, 1.8372912)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jblsg"]
+size = Vector3(0.12, 0.5681539, 3.1582031)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ec1mq"]
+shading_mode = 0
+albedo_color = Color(0, 1.7626109, 1.2874724, 1.9541991)
+
+[sub_resource type="BoxMesh" id="BoxMesh_swk35"]
+size = Vector3(0.12, 0.9903089, 3.1582031)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qck1c"]
+shading_mode = 0
+albedo_color = Color(1.3780422, 0.6512267, 0.9710256, 1.4827037)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6wnth"]
+size = Vector3(0.12, 0.68337953, 3.1582031)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jm6wg"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_v57ht"]
+size = Vector3(5.8796635, 24.030746, 5.8796635)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i1bje"]
+shading_mode = 0
+albedo_color = Color(0, 1.072608, 0.78347015, 1.1891958)
+
+[sub_resource type="BoxMesh" id="BoxMesh_isism"]
+size = Vector3(0.12, 1.3639586, 4.7037306)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_roxc6"]
+shading_mode = 0
+albedo_color = Color(0.20135252, 0.4436581, 0.8395376, 0.87025243)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1tfoo"]
+size = Vector3(0.12, 0.8229573, 4.7037306)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k04g6"]
+shading_mode = 0
+albedo_color = Color(1.2063813, 0.61037153, 1.7736678, 1.8311145)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lhbja"]
+size = Vector3(0.12, 0.6649968, 4.7037306)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o314d"]
+shading_mode = 0
+albedo_color = Color(0, 1.5800388, 1.1541153, 1.7517822)
+
+[sub_resource type="BoxMesh" id="BoxMesh_irg07"]
+size = Vector3(0.12, 0.6050755, 4.7037306)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v8mi1"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_v0wf1"]
+size = Vector3(4.9255023, 43.526825, 4.9255023)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7ck8e"]
+shading_mode = 0
+albedo_color = Color(0, 1.1897643, 0.8690452, 1.3190864)
+
+[sub_resource type="BoxMesh" id="BoxMesh_s7qi0"]
+size = Vector3(0.12, 0.85438716, 3.9404018)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_30pk0"]
+shading_mode = 0
+albedo_color = Color(0.4402797, 0.97010785, 1.8357425, 1.9029038)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yv6fs"]
+size = Vector3(0.12, 0.89860034, 3.9404018)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yyl16"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_hbkgu"]
+size = Vector3(6.544091, 34.54176, 6.544091)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0tl5s"]
+shading_mode = 0
+albedo_color = Color(1.2786397, 0.6469308, 1.8799047, 1.9407923)
+
+[sub_resource type="BoxMesh" id="BoxMesh_requw"]
+size = Vector3(0.12, 1.0763607, 5.235273)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b8dij"]
+shading_mode = 0
+albedo_color = Color(0.824571, 0.41719365, 1.2123157, 1.251581)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oyv7b"]
+size = Vector3(0.12, 1.2121532, 5.235273)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_feo7v"]
+shading_mode = 0
+albedo_color = Color(1.2528895, 0.63390243, 1.8420458, 1.9017072)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i0mdk"]
+size = Vector3(0.12, 1.0549512, 5.235273)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kjgyo"]
+shading_mode = 0
+albedo_color = Color(0, 1.3179843, 0.9627016, 1.4612435)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ad7u2"]
+size = Vector3(0.12, 1.3491106, 5.235273)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8i1w7"]
+shading_mode = 0
+albedo_color = Color(0.25644436, 0.56504697, 1.0692426, 1.1083612)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8rohf"]
+size = Vector3(0.12, 0.60925645, 5.235273)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cy7kk"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_g8ash"]
+size = Vector3(7.357959, 42.117012, 7.357959)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3u53h"]
+shading_mode = 0
+albedo_color = Color(0.8852728, 0.44790587, 1.3015617, 1.3437176)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nhwse"]
+size = Vector3(0.12, 1.1875077, 5.886367)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82w6c"]
+shading_mode = 0
+albedo_color = Color(0.29161027, 0.64253116, 1.2158666, 1.2603495)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jj5u6"]
+size = Vector3(0.12, 0.7467867, 5.886367)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aagtg"]
+shading_mode = 0
+albedo_color = Color(0, 0.9791406, 0.71519834, 1.0855689)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8i7fm"]
+size = Vector3(0.12, 0.82523185, 5.886367)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5vndq"]
+shading_mode = 0
+albedo_color = Color(0, 1.6625655, 1.2143956, 1.8432791)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2mlwr"]
+size = Vector3(0.12, 1.1020144, 5.886367)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k8akq"]
+shading_mode = 0
+albedo_color = Color(0, 1.273386, 0.9301255, 1.4117975)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mxe5h"]
+size = Vector3(0.12, 1.3535802, 5.886367)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n4qyw"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_p5htb"]
+size = Vector3(4.0118694, 37.68869, 4.0118694)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ewn20"]
+shading_mode = 0
+albedo_color = Color(0.5557071, 0.28116134, 0.8170217, 0.843484)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5pwex"]
+size = Vector3(0.12, 0.570227, 3.2094955)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jqnni"]
+shading_mode = 0
+albedo_color = Color(1.3663819, 0.64571637, 0.9628092, 1.4701577)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ngwwl"]
+size = Vector3(0.12, 0.5078158, 3.2094955)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kgjao"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_7irun"]
+size = Vector3(3.606988, 21.529812, 3.606988)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xhwec"]
+shading_mode = 0
+albedo_color = Color(0, 1.7383987, 1.269787, 1.927355)
+
+[sub_resource type="BoxMesh" id="BoxMesh_te5iv"]
+size = Vector3(0.12, 0.7752905, 2.8855903)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x7yhr"]
+shading_mode = 0
+albedo_color = Color(1.2227159, 0.618636, 1.7976834, 1.8559079)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1yme3"]
+size = Vector3(0.12, 0.8310634, 2.8855903)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l0dtv"]
+shading_mode = 0
+albedo_color = Color(0.99562556, 0.5037391, 1.4638066, 1.5112174)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6raip"]
+size = Vector3(0.12, 0.95579183, 2.8855903)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0reuk"]
+shading_mode = 0
+albedo_color = Color(0.7934498, 0.37496364, 0.5590976, 0.85371184)
+
+[sub_resource type="BoxMesh" id="BoxMesh_11n2j"]
+size = Vector3(0.12, 0.72787225, 2.8855903)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2f6t5"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_wj2cs"]
+size = Vector3(6.0288124, 30.60493, 6.0288124)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q8hlb"]
+shading_mode = 0
+albedo_color = Color(0.76157, 0.35989806, 0.53663373, 0.81941074)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gbkud"]
+size = Vector3(0.12, 0.8049283, 4.82305)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3qaax"]
+shading_mode = 0
+albedo_color = Color(0.35659003, 0.7857069, 1.4867991, 1.5411942)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xernt"]
+size = Vector3(0.12, 1.3790661, 4.82305)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xkw7l"]
+shading_mode = 0
+albedo_color = Color(1.848246, 0.8734327, 1.3023506, 1.9886191)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p6ppw"]
+size = Vector3(0.12, 0.7173691, 4.82305)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_51h5h"]
+shading_mode = 0
+albedo_color = Color(0, 1.2605714, 0.92076516, 1.3975899)
+
+[sub_resource type="BoxMesh" id="BoxMesh_u0kb2"]
+size = Vector3(0.12, 1.0357723, 4.82305)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ki557"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_vywlk"]
+size = Vector3(3.9354496, 40.108494, 3.9354496)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tnpae"]
+shading_mode = 0
+albedo_color = Color(0, 1.2389461, 0.9049693, 1.3736141)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4qx8q"]
+size = Vector3(0.12, 0.5568245, 3.1483598)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_31enp"]
+shading_mode = 0
+albedo_color = Color(0, 1.3281296, 0.9701121, 1.4724915)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mjpcn"]
+size = Vector3(0.12, 1.3846322, 3.1483598)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qkslr"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_jwbhb"]
+size = Vector3(6.4639864, 18.610992, 6.4639864)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xk6ae"]
+shading_mode = 0
+albedo_color = Color(0.37370154, 0.8234102, 1.5581454, 1.6151507)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n83d8"]
+size = Vector3(0.12, 0.7615109, 5.1711893)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_twa7g"]
+shading_mode = 0
+albedo_color = Color(0.98647875, 0.49911126, 1.4503586, 1.4973338)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7nmp3"]
+size = Vector3(0.12, 0.9003847, 5.1711893)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rjda0"]
+shading_mode = 0
+albedo_color = Color(1.7146039, 0.8102769, 1.2081808, 1.8448269)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pwy33"]
+size = Vector3(0.12, 1.2559619, 5.1711893)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iklee"]
+shading_mode = 0
+albedo_color = Color(0, 1.0632304, 0.7766205, 1.1787989)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6ybxk"]
+size = Vector3(0.12, 1.1562662, 5.1711893)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_56ejk"]
+shading_mode = 0
+albedo_color = Color(0, 0.98210865, 0.71736634, 1.0888596)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cxhve"]
+size = Vector3(0.12, 1.3046222, 5.1711893)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kk8dm"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_pbe26"]
+size = Vector3(4.203782, 14.482654, 4.203782)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_67f6c"]
+shading_mode = 0
+albedo_color = Color(1.1338078, 0.5358079, 0.7989279, 1.2199198)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cys3f"]
+size = Vector3(0.12, 0.60784197, 3.3630257)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5qcyg"]
+shading_mode = 0
+albedo_color = Color(0.9299154, 0.43945372, 0.65525687, 1.0005419)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cxbja"]
+size = Vector3(0.12, 1.3460344, 3.3630257)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rlloe"]
+shading_mode = 0
+albedo_color = Color(0, 0.96683186, 0.70620763, 1.0719223)
+
+[sub_resource type="BoxMesh" id="BoxMesh_y8y08"]
+size = Vector3(0.12, 0.62871075, 3.3630257)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mmu7v"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_fe2i6"]
+size = Vector3(6.682563, 40.253124, 6.682563)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kfm2a"]
+shading_mode = 0
+albedo_color = Color(1.2639105, 0.63947856, 1.8582493, 1.9184356)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6nr0j"]
+size = Vector3(0.12, 0.5547974, 5.3460503)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t2jv8"]
+shading_mode = 0
+albedo_color = Color(0.35914853, 0.7913443, 1.4974668, 1.5522522)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tet21"]
+size = Vector3(0.12, 0.5747241, 5.3460503)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l7dqe"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_0idfe"]
+size = Vector3(3.6698914, 26.652517, 3.6698914)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_574jw"]
+shading_mode = 0
+albedo_color = Color(0.7489176, 0.35391885, 0.5277183, 0.8057974)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gwtqn"]
+size = Vector3(0.12, 1.2211168, 2.935913)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0hy44"]
+shading_mode = 0
+albedo_color = Color(0.73742265, 0.37310073, 1.0841868, 1.1193022)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lvek8"]
+size = Vector3(0.12, 1.0788114, 2.935913)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8ly6"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_idikm"]
+size = Vector3(6.308316, 15.961782, 6.308316)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6b576"]
+shading_mode = 0
+albedo_color = Color(0, 1.567523, 1.1449734, 1.737906)
+
+[sub_resource type="BoxMesh" id="BoxMesh_srx5s"]
+size = Vector3(0.12, 1.2847042, 5.046653)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_evkry"]
+shading_mode = 0
+albedo_color = Color(0, 1.555246, 1.1360058, 1.7242944)
+
+[sub_resource type="BoxMesh" id="BoxMesh_c53ja"]
+size = Vector3(0.12, 0.5916738, 5.046653)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0ecwh"]
+shading_mode = 0
+albedo_color = Color(0, 1.557159, 1.1374031, 1.7264154)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1n8u4"]
+size = Vector3(0.12, 0.57355225, 5.046653)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t6fep"]
+shading_mode = 0
+albedo_color = Color(0.77345824, 0.39133304, 1.1371677, 1.1739991)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lqg26"]
+size = Vector3(0.12, 1.1308801, 5.046653)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kbfbs"]
+shading_mode = 0
+albedo_color = Color(0.8087255, 0.3821825, 0.5698614, 0.87014765)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pwbuf"]
+size = Vector3(0.12, 0.6868848, 5.046653)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ye1lw"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_i5fwu"]
+size = Vector3(3.9821854, 41.39417, 3.9821854)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2otdu"]
+shading_mode = 0
+albedo_color = Color(1.5535486, 0.7341664, 1.0946946, 1.6715395)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dw1jh"]
+size = Vector3(0.12, 0.8865298, 3.1857483)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h7u1d"]
+shading_mode = 0
+albedo_color = Color(1.2779787, 0.6465964, 1.878933, 1.939789)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n3f10"]
+size = Vector3(0.12, 0.8872584, 3.1857483)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iuc1m"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_cv0ao"]
+size = Vector3(6.3937297, 15.9014845, 6.3937297)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5xyig"]
+shading_mode = 0
+albedo_color = Color(1.5662959, 0.74019045, 1.1036769, 1.685255)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kf23c"]
+size = Vector3(0.12, 0.9949143, 5.1149836)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_huu2p"]
+shading_mode = 0
+albedo_color = Color(0.19032092, 0.41935122, 0.7935415, 0.8225735)
+
+[sub_resource type="BoxMesh" id="BoxMesh_afwcr"]
+size = Vector3(0.12, 1.3282946, 5.1149836)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gbb8o"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_d15rf"]
+size = Vector3(4.09264, 27.834152, 4.09264)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gmnmr"]
+shading_mode = 0
+albedo_color = Color(0, 0.88761425, 0.64834434, 0.9840941)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xbsxm"]
+size = Vector3(0.12, 1.3892049, 3.274112)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7h6nl"]
+shading_mode = 0
+albedo_color = Color(0, 0.9399952, 0.6866052, 1.0421686)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7j1dl"]
+size = Vector3(0.12, 0.86251855, 3.274112)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ve26f"]
+shading_mode = 0
+albedo_color = Color(1.2917132, 0.6535454, 1.8991259, 1.9606361)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bemfd"]
+size = Vector3(0.12, 0.7372516, 3.274112)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ndqih"]
+shading_mode = 0
+albedo_color = Color(0, 1.6140021, 1.1789232, 1.789437)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7ifqa"]
+size = Vector3(0.12, 0.75992715, 3.274112)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_03i01"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_yy8iq"]
+size = Vector3(7.0233316, 22.87612, 7.0233316)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7hsvk"]
+shading_mode = 0
+albedo_color = Color(0.22173126, 0.48856044, 0.9245066, 0.95833004)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ml5uu"]
+size = Vector3(0.12, 0.5650604, 5.618665)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p7rh4"]
+shading_mode = 0
+albedo_color = Color(0.42659143, 0.93994725, 1.7786694, 1.8437426)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ef17o"]
+size = Vector3(0.12, 1.1427996, 5.618665)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xa81o"]
+shading_mode = 0
+albedo_color = Color(0.8265538, 0.3906077, 0.58242404, 0.8893301)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jnmcf"]
+size = Vector3(0.12, 1.2743661, 5.618665)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u2xpd"]
+albedo_color = Color(0.039215688, 0.05490196, 0.101960786, 1)
+roughness = 0.6
+
+[sub_resource type="BoxMesh" id="BoxMesh_7rfyu"]
+size = Vector3(4.9736333, 31.726816, 4.9736333)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4lq8n"]
+shading_mode = 0
+albedo_color = Color(1.6025935, 0.75734377, 1.1292536, 1.7243094)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qy6lg"]
+size = Vector3(0.12, 0.65628004, 3.9789066)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hq6yo"]
+shading_mode = 0
+albedo_color = Color(0, 0.84859055, 0.61984, 0.9408286)
+
+[sub_resource type="BoxMesh" id="BoxMesh_djuys"]
+size = Vector3(0.12, 1.3981147, 3.9789066)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1yb2f"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x6q46"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7jws2"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_fnt8i"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w4xl1"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_t5he2"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2guny"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_87nsk"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_if1sb"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cym7i"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glhbk"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2gqwt"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yc1l"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_n4d50"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_who0r"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_li78j"]
+size = Vector3(0.25, 5.5, 0.25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_adhfx"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_idmer"]
+size = Vector3(2.5626018, 1.0290078, 1.3929522)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6s7al"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_blcug"]
+size = Vector3(2.567175, 0.9837607, 1.7880526)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sfi48"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_uwyu2"]
+size = Vector3(1.7566743, 1.1534808, 1.6611564)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dc23c"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_734up"]
+size = Vector3(2.2712965, 1.3327384, 1.4634765)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_urdsk"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_yeix4"]
+size = Vector3(2.3921046, 1.0987073, 1.2491217)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8i4sj"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_ajvsb"]
+size = Vector3(2.4101973, 1.4477516, 1.6535778)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hocjy"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_t3c8w"]
+size = Vector3(2.2142696, 1.5559738, 1.7376909)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q1be5"]
+albedo_color = Color(0.08627451, 0.10980392, 0.17254902, 1)
+metallic = 0.4
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BoxMesh_rio1d"]
+size = Vector3(1.9676309, 1.2972019, 1.7272258)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eq8j8"]
+albedo_color = Color(0.101960786, 0.13333334, 0.21176471, 1)
+metallic = 0.5
+roughness = 0.45
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4rv1l"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 3.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mffmf"]
+albedo_color = Color(0.101960786, 0.13333334, 0.21176471, 1)
+metallic = 0.5
+roughness = 0.45
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ul73f"]
+top_radius = 1.5
+bottom_radius = 1.5
+height = 3.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2bcen"]
+albedo_color = Color(0.050980393, 0.07058824, 0.1254902, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qkcrn"]
+size = Vector3(0.18, 11, 0.18)
+
+[node name="Stage1Rooftop" type="Node3D" unique_id=136242470]
+script = ExtResource("1_oping")
+stage_title = "暴雨霓虹天台"
+
+[node name="Bounds" type="Node3D" parent="." unique_id=497889465]
+
+[node name="P00" type="Marker3D" parent="Bounds" unique_id=291258508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -13.5)
+gizmo_extents = 0.8
+
+[node name="P01" type="Marker3D" parent="Bounds" unique_id=147920394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -13.5)
+gizmo_extents = 0.8
+
+[node name="P02" type="Marker3D" parent="Bounds" unique_id=1911147503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -10.5)
+gizmo_extents = 0.8
+
+[node name="P03" type="Marker3D" parent="Bounds" unique_id=1535506447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 10.5)
+gizmo_extents = 0.8
+
+[node name="P04" type="Marker3D" parent="Bounds" unique_id=614459230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 13.5)
+gizmo_extents = 0.8
+
+[node name="P05" type="Marker3D" parent="Bounds" unique_id=1288626111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 13.5)
+gizmo_extents = 0.8
+
+[node name="P06" type="Marker3D" parent="Bounds" unique_id=1133468286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, 10.5)
+gizmo_extents = 0.8
+
+[node name="P07" type="Marker3D" parent="Bounds" unique_id=1580391895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -10.5)
+gizmo_extents = 0.8
+
+[node name="PlayerStart" type="Marker3D" parent="." unique_id=205961469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+gizmo_extents = 0.8
+
+[node name="EnemySpawns" type="Node3D" parent="." unique_id=1051014580]
+
+[node name="S00" type="Marker3D" parent="EnemySpawns" unique_id=315613345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -12)
+gizmo_extents = 0.8
+
+[node name="S01" type="Marker3D" parent="EnemySpawns" unique_id=1608814558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -12.5)
+gizmo_extents = 0.8
+
+[node name="S02" type="Marker3D" parent="EnemySpawns" unique_id=1932990622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -12.5)
+gizmo_extents = 0.8
+
+[node name="S03" type="Marker3D" parent="EnemySpawns" unique_id=81788904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -12)
+gizmo_extents = 0.8
+
+[node name="S04" type="Marker3D" parent="EnemySpawns" unique_id=232124942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, 0)
+gizmo_extents = 0.8
+
+[node name="S05" type="Marker3D" parent="EnemySpawns" unique_id=136032474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+gizmo_extents = 0.8
+
+[node name="S06" type="Marker3D" parent="EnemySpawns" unique_id=19870015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 12)
+gizmo_extents = 0.8
+
+[node name="S07" type="Marker3D" parent="EnemySpawns" unique_id=1393093698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 12.5)
+gizmo_extents = 0.8
+
+[node name="S08" type="Marker3D" parent="EnemySpawns" unique_id=1585875401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12.5)
+gizmo_extents = 0.8
+
+[node name="S09" type="Marker3D" parent="EnemySpawns" unique_id=622434127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 12)
+gizmo_extents = 0.8
+
+[node name="BossSpawn" type="Marker3D" parent="." unique_id=473121530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9)
+gizmo_extents = 0.8
+
+[node name="Decor" type="Node3D" parent="." unique_id=1885339975]
+
+[node name="RoofSlab" type="MeshInstance3D" parent="Decor" unique_id=335440613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+material_override = SubResource("StandardMaterial3D_btcqy")
+mesh = SubResource("BoxMesh_p0t3n")
+
+[node name="ParapetN" type="MeshInstance3D" parent="Decor" unique_id=1709280501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -17)
+material_override = SubResource("StandardMaterial3D_2sadn")
+mesh = SubResource("BoxMesh_bol2i")
+
+[node name="ParapetS" type="MeshInstance3D" parent="Decor" unique_id=1223657985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 17)
+material_override = SubResource("StandardMaterial3D_2sadn")
+mesh = SubResource("BoxMesh_apyld")
+
+[node name="ParapetW" type="MeshInstance3D" parent="Decor" unique_id=255196009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 0.5, 0)
+material_override = SubResource("StandardMaterial3D_2sadn")
+mesh = SubResource("BoxMesh_br0ip")
+
+[node name="ParapetE" type="MeshInstance3D" parent="Decor" unique_id=1201429710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 0.5, 0)
+material_override = SubResource("StandardMaterial3D_2sadn")
+mesh = SubResource("BoxMesh_popwr")
+
+[node name="LaneLong" type="MeshInstance3D" parent="Decor" unique_id=653755191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015, 0)
+material_override = SubResource("StandardMaterial3D_bplcq")
+mesh = SubResource("BoxMesh_35ens")
+
+[node name="LaneShort" type="MeshInstance3D" parent="Decor" unique_id=2058565944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015, 0)
+material_override = SubResource("StandardMaterial3D_bplcq")
+mesh = SubResource("BoxMesh_wnhgq")
+
+[node name="HelipadRing" type="MeshInstance3D" parent="Decor" unique_id=851297256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+material_override = SubResource("StandardMaterial3D_fexw7")
+mesh = SubResource("TorusMesh_857fn")
+
+[node name="HelipadRingOuter" type="MeshInstance3D" parent="Decor" unique_id=2026175937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+material_override = SubResource("StandardMaterial3D_hekxi")
+mesh = SubResource("TorusMesh_1iiot")
+
+[node name="Skyline" type="Node3D" parent="Decor" unique_id=1934763004]
+
+[node name="Tower00" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2035233891]
+transform = Transform3D(0.9999708, 0, 0.007643219, 0, 1, 0, -0.007643219, 0, 0.9999708, 62.209976, 4.748417, -0.47549835)
+material_override = SubResource("StandardMaterial3D_o7d5r")
+mesh = SubResource("BoxMesh_ypxvo")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower00" unique_id=541255452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0322003, 0.5650263, 0)
+material_override = SubResource("StandardMaterial3D_y6eui")
+mesh = SubResource("BoxMesh_3dbus")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower00" unique_id=710147447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0322003, 6.418684, 0)
+material_override = SubResource("StandardMaterial3D_gdrcp")
+mesh = SubResource("BoxMesh_pvhwm")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower00" unique_id=225802228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0322003, -2.4585085, 0)
+material_override = SubResource("StandardMaterial3D_eiqr2")
+mesh = SubResource("BoxMesh_4i3dy")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower00" unique_id=123161761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0322003, -9.724762, 0)
+material_override = SubResource("StandardMaterial3D_c01mf")
+mesh = SubResource("BoxMesh_olooy")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower00" unique_id=22916898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0322003, 9.370394, 0)
+material_override = SubResource("StandardMaterial3D_dbm0l")
+mesh = SubResource("BoxMesh_ove0h")
+
+[node name="Tower01" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1774993657]
+transform = Transform3D(0.99206114, 0, -0.12575668, 0, 1, 0, 0.12575668, 0, 0.99206114, 62.98521, 3.547348, 7.984196)
+material_override = SubResource("StandardMaterial3D_rjeeb")
+mesh = SubResource("BoxMesh_cfxco")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower01" unique_id=2088988458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5228205, 3.0829735, 0)
+material_override = SubResource("StandardMaterial3D_n43xi")
+mesh = SubResource("BoxMesh_aml3b")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower01" unique_id=74380203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5228205, -13.305378, 0)
+material_override = SubResource("StandardMaterial3D_i3q3t")
+mesh = SubResource("BoxMesh_l1ef1")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower01" unique_id=384370825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5228205, -5.9474306, 0)
+material_override = SubResource("StandardMaterial3D_yrjqi")
+mesh = SubResource("BoxMesh_513kv")
+
+[node name="Tower02" type="MeshInstance3D" parent="Decor/Skyline" unique_id=15502392]
+transform = Transform3D(0.9680555, 0, -0.250736, 0, 1, 0, 0.250736, 0, 0.9680555, 49.14072, 5.6964474, 12.727936)
+material_override = SubResource("StandardMaterial3D_6a0v6")
+mesh = SubResource("BoxMesh_pxsxn")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower02" unique_id=1504280449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.885221, 6.068392, 0)
+material_override = SubResource("StandardMaterial3D_b12to")
+mesh = SubResource("BoxMesh_eqg3w")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower02" unique_id=1121927731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.885221, 7.238863, 0)
+material_override = SubResource("StandardMaterial3D_4tjhy")
+mesh = SubResource("BoxMesh_depr2")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower02" unique_id=182991425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.885221, -5.997382, 0)
+material_override = SubResource("StandardMaterial3D_kxkk0")
+mesh = SubResource("BoxMesh_dmdnw")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower02" unique_id=2131529715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.885221, -9.470163, 0)
+material_override = SubResource("StandardMaterial3D_61ltm")
+mesh = SubResource("BoxMesh_agqrb")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower02" unique_id=1625615882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.885221, 13.087296, 0)
+material_override = SubResource("StandardMaterial3D_a7yni")
+mesh = SubResource("BoxMesh_k5nwk")
+
+[node name="Tower03" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1980396478]
+transform = Transform3D(0.9081172, 0, -0.41871613, 0, 1, 0, 0.41871613, 0, 0.9081172, 39.789883, -3.4264917, 18.346384)
+material_override = SubResource("StandardMaterial3D_lieqa")
+mesh = SubResource("BoxMesh_aehv3")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower03" unique_id=1819552273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.303202, 0.1619873, 0)
+material_override = SubResource("StandardMaterial3D_gr8qo")
+mesh = SubResource("BoxMesh_r02m1")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower03" unique_id=1075809277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.303202, 1.7852697, 0)
+material_override = SubResource("StandardMaterial3D_ievqf")
+mesh = SubResource("BoxMesh_4g37u")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower03" unique_id=1859258609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.303202, 4.5340633, 0)
+material_override = SubResource("StandardMaterial3D_sbfav")
+mesh = SubResource("BoxMesh_kjpmp")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower03" unique_id=1098885584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.303202, 0.30897617, 0)
+material_override = SubResource("StandardMaterial3D_0x6l8")
+mesh = SubResource("BoxMesh_5ppgy")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower03" unique_id=12538625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.303202, 2.3896284, 0)
+material_override = SubResource("StandardMaterial3D_jhppr")
+mesh = SubResource("BoxMesh_53j10")
+
+[node name="Tower04" type="MeshInstance3D" parent="Decor/Skyline" unique_id=379564286]
+transform = Transform3D(0.84078556, 0, -0.5413683, 0, 1, 0, 0.5413683, 0, 0.84078556, 57.99708, 2.385172, 37.343388)
+material_override = SubResource("StandardMaterial3D_3pq35")
+mesh = SubResource("BoxMesh_ogu1l")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower04" unique_id=1523388801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6457887, 10.770418, 0)
+material_override = SubResource("StandardMaterial3D_dgbrq")
+mesh = SubResource("BoxMesh_dvyyd")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower04" unique_id=1107368279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6457887, -6.8005514, 0)
+material_override = SubResource("StandardMaterial3D_3s4nb")
+mesh = SubResource("BoxMesh_xwv1h")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower04" unique_id=57591917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6457887, -8.937956, 0)
+material_override = SubResource("StandardMaterial3D_3gkp8")
+mesh = SubResource("BoxMesh_mygjj")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower04" unique_id=1551934904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6457887, -12.050731, 0)
+material_override = SubResource("StandardMaterial3D_4gcci")
+mesh = SubResource("BoxMesh_i3eu4")
+
+[node name="Tower05" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1172642389]
+transform = Transform3D(0.7767613, 0, -0.6297951, 0, 1, 0, 0.6297951, 0, 0.7767613, 40.587086, 2.6516266, 32.907852)
+material_override = SubResource("StandardMaterial3D_m1gnn")
+mesh = SubResource("BoxMesh_p6rov")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower05" unique_id=1679031407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1940625, -10.087661, 0)
+material_override = SubResource("StandardMaterial3D_nejyr")
+mesh = SubResource("BoxMesh_agphp")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower05" unique_id=1912922890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1940625, -1.0482044, 0)
+material_override = SubResource("StandardMaterial3D_xgwbv")
+mesh = SubResource("BoxMesh_an87t")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower05" unique_id=1515491703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1940625, -3.8140888, 0)
+material_override = SubResource("StandardMaterial3D_m4av8")
+mesh = SubResource("BoxMesh_vyrqc")
+
+[node name="Tower06" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1298770418]
+transform = Transform3D(0.7071243, 0, -0.70708925, 0, 1, 0, 0.70708925, 0, 0.7071243, 49.352936, -6.6652775, 49.35049)
+material_override = SubResource("StandardMaterial3D_r1rb2")
+mesh = SubResource("BoxMesh_7db1a")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower06" unique_id=763800532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0443919, 0.10452509, 0)
+material_override = SubResource("StandardMaterial3D_3fd0o")
+mesh = SubResource("BoxMesh_7uwne")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower06" unique_id=779873244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0443919, -2.6551733, 0)
+material_override = SubResource("StandardMaterial3D_4v2x1")
+mesh = SubResource("BoxMesh_iacrn")
+
+[node name="Tower07" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1923211277]
+transform = Transform3D(0.5709723, 0, -0.82096934, 0, 1, 0, 0.82096934, 0, 0.5709723, 27.877901, -3.4466305, 40.084084)
+material_override = SubResource("StandardMaterial3D_usp5r")
+mesh = SubResource("BoxMesh_kw0r3")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower07" unique_id=1115946317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2174435, -3.6952362, 0)
+material_override = SubResource("StandardMaterial3D_7tbwp")
+mesh = SubResource("BoxMesh_nngem")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower07" unique_id=48669099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2174435, 3.3148699, 0)
+material_override = SubResource("StandardMaterial3D_pcp5y")
+mesh = SubResource("BoxMesh_pevwd")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower07" unique_id=864978844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2174435, -2.046424, 0)
+material_override = SubResource("StandardMaterial3D_gnril")
+mesh = SubResource("BoxMesh_1tmvx")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower07" unique_id=1894782813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2174435, 2.7629538, 0)
+material_override = SubResource("StandardMaterial3D_skow4")
+mesh = SubResource("BoxMesh_oyxw7")
+
+[node name="Tower08" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2129769749]
+transform = Transform3D(0.44769073, 0, -0.89418846, 0, 1, 0, 0.89418846, 0, 0.44769073, 22.283445, 6.302746, 44.507504)
+material_override = SubResource("StandardMaterial3D_dm85g")
+mesh = SubResource("BoxMesh_6o2ob")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower08" unique_id=1261002621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1918771, 15.145292, 0)
+material_override = SubResource("StandardMaterial3D_0n8kp")
+mesh = SubResource("BoxMesh_xgfdf")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower08" unique_id=108965716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1918771, -1.4094582, 0)
+material_override = SubResource("StandardMaterial3D_m1yht")
+mesh = SubResource("BoxMesh_bsqg8")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower08" unique_id=1167327804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1918771, -16.15561, 0)
+material_override = SubResource("StandardMaterial3D_dqopg")
+mesh = SubResource("BoxMesh_powph")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower08" unique_id=284849213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1918771, -12.828414, 0)
+material_override = SubResource("StandardMaterial3D_iag3f")
+mesh = SubResource("BoxMesh_2ty5l")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower08" unique_id=1308566814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1918771, 4.1613255, 0)
+material_override = SubResource("StandardMaterial3D_55f4v")
+mesh = SubResource("BoxMesh_fg6ao")
+
+[node name="Tower09" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1410669581]
+transform = Transform3D(0.33910283, 0, -0.9407493, 0, 1, 0, 0.9407493, 0, 0.33910283, 18.334173, 1.8706837, 50.86322)
+material_override = SubResource("StandardMaterial3D_gighc")
+mesh = SubResource("BoxMesh_x73p7")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower09" unique_id=1856608929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4939177, 6.5822144, 0)
+material_override = SubResource("StandardMaterial3D_qb6jh")
+mesh = SubResource("BoxMesh_gy4jy")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower09" unique_id=1334655908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4939177, 10.69031, 0)
+material_override = SubResource("StandardMaterial3D_8sk63")
+mesh = SubResource("BoxMesh_yg165")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower09" unique_id=1689832973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4939177, 0.3078127, 0)
+material_override = SubResource("StandardMaterial3D_3xf7s")
+mesh = SubResource("BoxMesh_qd8gs")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower09" unique_id=1036932146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4939177, 10.002909, 0)
+material_override = SubResource("StandardMaterial3D_hkb8l")
+mesh = SubResource("BoxMesh_uyp6a")
+
+[node name="Tower10" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1628694562]
+transform = Transform3D(0.1916555, 0, -0.98146224, 0, 1, 0, 0.98146224, 0, 0.1916555, 11.667441, 5.6522007, 59.748646)
+material_override = SubResource("StandardMaterial3D_ip8ju")
+mesh = SubResource("BoxMesh_33o58")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower10" unique_id=2123196016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.375634, 10.874314, 0)
+material_override = SubResource("StandardMaterial3D_3i7yx")
+mesh = SubResource("BoxMesh_f270e")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower10" unique_id=35407003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.375634, -1.4063282, 0)
+material_override = SubResource("StandardMaterial3D_ebuni")
+mesh = SubResource("BoxMesh_ati30")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower10" unique_id=23429667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.375634, 4.377696, 0)
+material_override = SubResource("StandardMaterial3D_slq8e")
+mesh = SubResource("BoxMesh_8jt06")
+
+[node name="Tower11" type="MeshInstance3D" parent="Decor/Skyline" unique_id=852903698]
+transform = Transform3D(0.088135496, 0, -0.9961085, 0, 1, 0, 0.9961085, 0, 0.088135496, 4.6245923, -3.3114738, 52.267235)
+material_override = SubResource("StandardMaterial3D_4a34k")
+mesh = SubResource("BoxMesh_1v14y")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower11" unique_id=1647262270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0436482, 9.330297, 0)
+material_override = SubResource("StandardMaterial3D_vn2ds")
+mesh = SubResource("BoxMesh_1viab")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower11" unique_id=622513376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0436482, -3.693081, 0)
+material_override = SubResource("StandardMaterial3D_0k5ry")
+mesh = SubResource("BoxMesh_uys0x")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower11" unique_id=432413956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0436482, 5.209674, 0)
+material_override = SubResource("StandardMaterial3D_ve6jc")
+mesh = SubResource("BoxMesh_15aa7")
+
+[node name="Tower12" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2137202634]
+transform = Transform3D(-0.07395345, 0, -0.9972617, 0, 1, 0, 0.9972617, 0, -0.07395345, -4.0815516, 7.0375614, 55.03966)
+material_override = SubResource("StandardMaterial3D_45k5g")
+mesh = SubResource("BoxMesh_oaulb")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower12" unique_id=673165662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4476717, -13.438151, 0)
+material_override = SubResource("StandardMaterial3D_gfhtu")
+mesh = SubResource("BoxMesh_tusrj")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower12" unique_id=645350215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4476717, 10.386852, 0)
+material_override = SubResource("StandardMaterial3D_0edau")
+mesh = SubResource("BoxMesh_7vr1i")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower12" unique_id=1134794874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4476717, -10.628937, 0)
+material_override = SubResource("StandardMaterial3D_yjkrl")
+mesh = SubResource("BoxMesh_7f771")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower12" unique_id=818482261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4476717, 8.669542, 0)
+material_override = SubResource("StandardMaterial3D_5jxnv")
+mesh = SubResource("BoxMesh_qy10o")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower12" unique_id=532630858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4476717, 0.6347885, 0)
+material_override = SubResource("StandardMaterial3D_8grsq")
+mesh = SubResource("BoxMesh_hsllc")
+
+[node name="Tower13" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1652999672]
+transform = Transform3D(-0.21520787, 0, -0.9765683, 0, 1, 0, 0.9765683, 0, -0.21520787, -9.076715, -5.646158, 41.188236)
+material_override = SubResource("StandardMaterial3D_r8wsb")
+mesh = SubResource("BoxMesh_d7j2l")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower13" unique_id=940304382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3525252, -2.830488, 0)
+material_override = SubResource("StandardMaterial3D_6lmrl")
+mesh = SubResource("BoxMesh_46sqm")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower13" unique_id=1911389139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3525252, 2.3147273, 0)
+material_override = SubResource("StandardMaterial3D_tlo3s")
+mesh = SubResource("BoxMesh_urd63")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower13" unique_id=1755621139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3525252, -6.371753, 0)
+material_override = SubResource("StandardMaterial3D_0edqy")
+mesh = SubResource("BoxMesh_4yyre")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower13" unique_id=1763460670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3525252, -3.021609, 0)
+material_override = SubResource("StandardMaterial3D_6rn2g")
+mesh = SubResource("BoxMesh_g0ivl")
+
+[node name="Tower14" type="MeshInstance3D" parent="Decor/Skyline" unique_id=850355160]
+transform = Transform3D(-0.34360012, 0, -0.93911606, 0, 1, 0, 0.93911606, 0, -0.34360012, -18.210844, 3.4821625, 49.773247)
+material_override = SubResource("StandardMaterial3D_ayehe")
+mesh = SubResource("BoxMesh_wwug0")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower14" unique_id=188048026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2143238, 11.449321, 0)
+material_override = SubResource("StandardMaterial3D_8w70s")
+mesh = SubResource("BoxMesh_qctpi")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower14" unique_id=1314595817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2143238, -4.643832, 0)
+material_override = SubResource("StandardMaterial3D_7jk8g")
+mesh = SubResource("BoxMesh_xkls6")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower14" unique_id=1964287651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2143238, 7.150689, 0)
+material_override = SubResource("StandardMaterial3D_sj0od")
+mesh = SubResource("BoxMesh_kjhmu")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower14" unique_id=1364528246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2143238, -2.0116205, 0)
+material_override = SubResource("StandardMaterial3D_wjwoj")
+mesh = SubResource("BoxMesh_l44vo")
+
+[node name="Tower15" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1123208164]
+transform = Transform3D(-0.44928297, 0, -0.8933895, 0, 1, 0, 0.8933895, 0, -0.44928297, -29.886856, 7.122753, 59.42938)
+material_override = SubResource("StandardMaterial3D_sgd4o")
+mesh = SubResource("BoxMesh_ymclf")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower15" unique_id=1939449164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3993487, 17.629759, 0)
+material_override = SubResource("StandardMaterial3D_1ivs5")
+mesh = SubResource("BoxMesh_wjf24")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower15" unique_id=1100279578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3993487, -5.217287, 0)
+material_override = SubResource("StandardMaterial3D_p621q")
+mesh = SubResource("BoxMesh_1yyxp")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower15" unique_id=1656208110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3993487, 18.95162, 0)
+material_override = SubResource("StandardMaterial3D_rowcc")
+mesh = SubResource("BoxMesh_j14cp")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower15" unique_id=1291252572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3993487, -4.1536818, 0)
+material_override = SubResource("StandardMaterial3D_xq7gl")
+mesh = SubResource("BoxMesh_6vj1x")
+
+[node name="Tower16" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1635137382]
+transform = Transform3D(-0.5554566, 0, -0.83154553, 0, 1, 0, 0.83154553, 0, -0.5554566, -26.844236, 3.8362312, 40.187134)
+material_override = SubResource("StandardMaterial3D_3rfxq")
+mesh = SubResource("BoxMesh_pqrhq")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower16" unique_id=1646785160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1234431, 0.7518616, 0)
+material_override = SubResource("StandardMaterial3D_3mcux")
+mesh = SubResource("BoxMesh_mn0c8")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower16" unique_id=2116621865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1234431, -9.484028, 0)
+material_override = SubResource("StandardMaterial3D_76ap7")
+mesh = SubResource("BoxMesh_lvicu")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower16" unique_id=134582024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1234431, 5.5675592, 0)
+material_override = SubResource("StandardMaterial3D_mc1dv")
+mesh = SubResource("BoxMesh_wuafx")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower16" unique_id=638399844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1234431, 5.1915617, 0)
+material_override = SubResource("StandardMaterial3D_axwe7")
+mesh = SubResource("BoxMesh_ehbog")
+
+[node name="Tower17" type="MeshInstance3D" parent="Decor/Skyline" unique_id=280288558]
+transform = Transform3D(-0.6783076, 0, -0.7347781, 0, 1, 0, 0.7347781, 0, -0.6783076, -39.886734, -4.4450493, 43.207386)
+material_override = SubResource("StandardMaterial3D_lsfuw")
+mesh = SubResource("BoxMesh_jk6ip")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower17" unique_id=989173288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.856206, -3.4822297, 0)
+material_override = SubResource("StandardMaterial3D_lebjy")
+mesh = SubResource("BoxMesh_m6m8d")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower17" unique_id=770045202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.856206, -1.6761494, 0)
+material_override = SubResource("StandardMaterial3D_c6t7i")
+mesh = SubResource("BoxMesh_uwriy")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower17" unique_id=9721756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.856206, -1.3244858, 0)
+material_override = SubResource("StandardMaterial3D_h2jqw")
+mesh = SubResource("BoxMesh_wdr4a")
+
+[node name="Tower18" type="MeshInstance3D" parent="Decor/Skyline" unique_id=427070319]
+transform = Transform3D(-0.7916871, 0, -0.6109268, 0, 1, 0, 0.6109268, 0, -0.7916871, -39.85797, -3.7060995, 30.757479)
+material_override = SubResource("StandardMaterial3D_4jwhj")
+mesh = SubResource("BoxMesh_v3hwp")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower18" unique_id=1162801444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0586436, -3.752689, 0)
+material_override = SubResource("StandardMaterial3D_h03qp")
+mesh = SubResource("BoxMesh_44a2n")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower18" unique_id=1483054760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0586436, -7.4804707, 0)
+material_override = SubResource("StandardMaterial3D_su5o5")
+mesh = SubResource("BoxMesh_t6slh")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower18" unique_id=676890469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0586436, 6.2766886, 0)
+material_override = SubResource("StandardMaterial3D_xwn7a")
+mesh = SubResource("BoxMesh_oe1r5")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower18" unique_id=1595667811]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0586436, 6.660331, 0)
+material_override = SubResource("StandardMaterial3D_l4j8p")
+mesh = SubResource("BoxMesh_q0y8s")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower18" unique_id=1064789069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0586436, -2.5103269, 0)
+material_override = SubResource("StandardMaterial3D_m1f0m")
+mesh = SubResource("BoxMesh_nyg7d")
+
+[node name="Tower19" type="MeshInstance3D" parent="Decor/Skyline" unique_id=697149312]
+transform = Transform3D(-0.8426415, 0, -0.53847504, 0, 1, 0, 0.53847504, 0, -0.8426415, -49.052563, 5.5347786, 31.346169)
+material_override = SubResource("StandardMaterial3D_4eirp")
+mesh = SubResource("BoxMesh_j06pm")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower19" unique_id=1020598870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.07932, 6.5739613, 0)
+material_override = SubResource("StandardMaterial3D_wejmi")
+mesh = SubResource("BoxMesh_wpq4j")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower19" unique_id=1249641529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.07932, 7.0914955, 0)
+material_override = SubResource("StandardMaterial3D_1ixpl")
+mesh = SubResource("BoxMesh_cw58a")
+
+[node name="Tower20" type="MeshInstance3D" parent="Decor/Skyline" unique_id=813161862]
+transform = Transform3D(-0.9059744, 0, -0.42333254, 0, 1, 0, 0.42333254, 0, -0.9059744, -54.83289, 3.5028305, 25.621645)
+material_override = SubResource("StandardMaterial3D_81trd")
+mesh = SubResource("BoxMesh_iypc2")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower20" unique_id=332095407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.390606, -9.69645, 0)
+material_override = SubResource("StandardMaterial3D_eyde6")
+mesh = SubResource("BoxMesh_0t2ct")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower20" unique_id=106939322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.390606, -13.298447, 0)
+material_override = SubResource("StandardMaterial3D_gp48s")
+mesh = SubResource("BoxMesh_n4h2c")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower20" unique_id=61772075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.390606, -2.0690155, 0)
+material_override = SubResource("StandardMaterial3D_qpoei")
+mesh = SubResource("BoxMesh_2llxe")
+
+[node name="Tower21" type="MeshInstance3D" parent="Decor/Skyline" unique_id=571174456]
+transform = Transform3D(-0.971674, 0, -0.23632507, 0, 1, 0, 0.23632507, 0, -0.971674, -65.119675, -1.1520958, 15.838037)
+material_override = SubResource("StandardMaterial3D_r612p")
+mesh = SubResource("BoxMesh_npatv")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower21" unique_id=1272935874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.620625, 3.826621, 0)
+material_override = SubResource("StandardMaterial3D_bwlhs")
+mesh = SubResource("BoxMesh_djb7q")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower21" unique_id=962917417]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.620625, 9.549739, 0)
+material_override = SubResource("StandardMaterial3D_vyr0g")
+mesh = SubResource("BoxMesh_anslr")
+
+[node name="Tower22" type="MeshInstance3D" parent="Decor/Skyline" unique_id=164111743]
+transform = Transform3D(-0.9901605, 0, -0.13993621, 0, 1, 0, 0.13993621, 0, -0.9901605, -56.92694, -6.1928234, 8.045299)
+material_override = SubResource("StandardMaterial3D_7ks1m")
+mesh = SubResource("BoxMesh_ptmus")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower22" unique_id=1587300988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1133876, 2.5218377, 0)
+material_override = SubResource("StandardMaterial3D_iedtm")
+mesh = SubResource("BoxMesh_top5n")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower22" unique_id=2094542972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1133876, 0.48983192, 0)
+material_override = SubResource("StandardMaterial3D_g52yf")
+mesh = SubResource("BoxMesh_ha6vu")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower22" unique_id=582683926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1133876, 0.9679723, 0)
+material_override = SubResource("StandardMaterial3D_3xwch")
+mesh = SubResource("BoxMesh_1ns66")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower22" unique_id=2094900862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1133876, 5.13821, 0)
+material_override = SubResource("StandardMaterial3D_0w21p")
+mesh = SubResource("BoxMesh_6llxs")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower22" unique_id=1313764877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1133876, 2.8863397, 0)
+material_override = SubResource("StandardMaterial3D_xghve")
+mesh = SubResource("BoxMesh_o1d3n")
+
+[node name="Tower23" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1436668178]
+transform = Transform3D(-0.9992754, 0, 0.038061094, 0, 1, 0, -0.038061094, 0, -0.9992754, -57.25928, -3.8262596, -2.1809287)
+material_override = SubResource("StandardMaterial3D_sdydo")
+mesh = SubResource("BoxMesh_gfb6s")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower23" unique_id=415277694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0149589, 8.750883, 0)
+material_override = SubResource("StandardMaterial3D_qm1bo")
+mesh = SubResource("BoxMesh_xehwl")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower23" unique_id=1038893955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0149589, -6.350415, 0)
+material_override = SubResource("StandardMaterial3D_jcy61")
+mesh = SubResource("BoxMesh_t3m8t")
+
+[node name="Tower24" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1698936007]
+transform = Transform3D(-0.9877648, 0, 0.15595114, 0, 1, 0, -0.15595114, 0, -0.9877648, -56.37484, 6.0098667, -8.900622)
+material_override = SubResource("StandardMaterial3D_fl0o6")
+mesh = SubResource("BoxMesh_6sk8m")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower24" unique_id=10647159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0146697, -6.422516, 0)
+material_override = SubResource("StandardMaterial3D_82lkq")
+mesh = SubResource("BoxMesh_5vq2m")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower24" unique_id=1718243318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0146697, 13.249367, 0)
+material_override = SubResource("StandardMaterial3D_jecgr")
+mesh = SubResource("BoxMesh_bc52x")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower24" unique_id=96028322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0146697, -11.003079, 0)
+material_override = SubResource("StandardMaterial3D_co01m")
+mesh = SubResource("BoxMesh_8krvw")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower24" unique_id=1735663668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0146697, -5.188486, 0)
+material_override = SubResource("StandardMaterial3D_beywn")
+mesh = SubResource("BoxMesh_1mdue")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower24" unique_id=1460551764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0146697, -13.903912, 0)
+material_override = SubResource("StandardMaterial3D_0up0l")
+mesh = SubResource("BoxMesh_yq6kn")
+
+[node name="Tower25" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1596453823]
+transform = Transform3D(-0.9611265, 0, 0.27610847, 0, 1, 0, -0.27610847, 0, -0.9611265, -54.877964, 7.616173, -15.765115)
+material_override = SubResource("StandardMaterial3D_n2j02")
+mesh = SubResource("BoxMesh_wggt1")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower25" unique_id=383675787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3503098, 16.866817, 0)
+material_override = SubResource("StandardMaterial3D_2j4wq")
+mesh = SubResource("BoxMesh_udtxs")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower25" unique_id=1373500706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3503098, 8.829805, 0)
+material_override = SubResource("StandardMaterial3D_vulth")
+mesh = SubResource("BoxMesh_bknfp")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower25" unique_id=1458045431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3503098, -3.8241167, 0)
+material_override = SubResource("StandardMaterial3D_k4g4m")
+mesh = SubResource("BoxMesh_xpm2m")
+
+[node name="Tower26" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1241880676]
+transform = Transform3D(-0.93149793, 0, 0.3637466, 0, 1, 0, -0.3637466, 0, -0.93149793, -45.183685, 7.971222, -17.644062)
+material_override = SubResource("StandardMaterial3D_sd3ho")
+mesh = SubResource("BoxMesh_pcfcp")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower26" unique_id=2112261596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9006171, 13.08452, 0)
+material_override = SubResource("StandardMaterial3D_264xo")
+mesh = SubResource("BoxMesh_0m8be")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower26" unique_id=1810159662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9006171, 7.474327, 0)
+material_override = SubResource("StandardMaterial3D_0xqbb")
+mesh = SubResource("BoxMesh_054ca")
+
+[node name="Tower27" type="MeshInstance3D" parent="Decor/Skyline" unique_id=413466459]
+transform = Transform3D(-0.8592338, 0, 0.5115831, 0, 1, 0, -0.5115831, 0, -0.8592338, -54.827522, 4.458418, -32.644012)
+material_override = SubResource("StandardMaterial3D_s203d")
+mesh = SubResource("BoxMesh_evixr")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower27" unique_id=1223995467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9938769, -5.673353, 0)
+material_override = SubResource("StandardMaterial3D_qt7xi")
+mesh = SubResource("BoxMesh_xj3nn")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower27" unique_id=1584254057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9938769, 15.953841, 0)
+material_override = SubResource("StandardMaterial3D_cxjad")
+mesh = SubResource("BoxMesh_2t5qd")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower27" unique_id=684357496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9938769, 4.803071, 0)
+material_override = SubResource("StandardMaterial3D_ygoqq")
+mesh = SubResource("BoxMesh_jblsg")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower27" unique_id=450178349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9938769, -3.131013, 0)
+material_override = SubResource("StandardMaterial3D_ec1mq")
+mesh = SubResource("BoxMesh_swk35")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower27" unique_id=1644659578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9938769, -10.6060295, 0)
+material_override = SubResource("StandardMaterial3D_qck1c")
+mesh = SubResource("BoxMesh_6wnth")
+
+[node name="Tower28" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1750215147]
+transform = Transform3D(-0.76513904, 0, 0.64386505, 0, 1, 0, -0.64386505, 0, -0.76513904, -53.000034, -1.9846268, -44.599567)
+material_override = SubResource("StandardMaterial3D_jm6wg")
+mesh = SubResource("BoxMesh_v57ht")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower28" unique_id=1888001932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9598317, -0.07008839, 0)
+material_override = SubResource("StandardMaterial3D_i1bje")
+mesh = SubResource("BoxMesh_isism")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower28" unique_id=1429931181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9598317, 9.3515625, 0)
+material_override = SubResource("StandardMaterial3D_roxc6")
+mesh = SubResource("BoxMesh_1tfoo")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower28" unique_id=1281610785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9598317, 1.482482, 0)
+material_override = SubResource("StandardMaterial3D_k04g6")
+mesh = SubResource("BoxMesh_lhbja")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower28" unique_id=269048471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9598317, 4.9591103, 0)
+material_override = SubResource("StandardMaterial3D_o314d")
+mesh = SubResource("BoxMesh_irg07")
+
+[node name="Tower29" type="MeshInstance3D" parent="Decor/Skyline" unique_id=579214923]
+transform = Transform3D(-0.65745723, 0, 0.7534918, 0, 1, 0, -0.7534918, 0, -0.65745723, -42.673782, 7.7634125, -48.90712)
+material_override = SubResource("StandardMaterial3D_v8mi1")
+mesh = SubResource("BoxMesh_v0wf1")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower29" unique_id=2090966640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4827511, 19.15103, 0)
+material_override = SubResource("StandardMaterial3D_7ck8e")
+mesh = SubResource("BoxMesh_s7qi0")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower29" unique_id=253060027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4827511, 13.432756, 0)
+material_override = SubResource("StandardMaterial3D_30pk0")
+mesh = SubResource("BoxMesh_yv6fs")
+
+[node name="Tower30" type="MeshInstance3D" parent="Decor/Skyline" unique_id=342129468]
+transform = Transform3D(-0.59661996, 0, 0.8025239, 0, 1, 0, -0.8025239, 0, -0.59661996, -27.047634, 3.2708797, -36.382263)
+material_override = SubResource("StandardMaterial3D_yyl16")
+mesh = SubResource("BoxMesh_hbkgu")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower30" unique_id=1505601698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2920456, -1.0009842, 0)
+material_override = SubResource("StandardMaterial3D_0tl5s")
+mesh = SubResource("BoxMesh_requw")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower30" unique_id=742431716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2920456, -8.801195, 0)
+material_override = SubResource("StandardMaterial3D_b8dij")
+mesh = SubResource("BoxMesh_oyv7b")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower30" unique_id=627543765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2920456, 15.287621, 0)
+material_override = SubResource("StandardMaterial3D_feo7v")
+mesh = SubResource("BoxMesh_i0mdk")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower30" unique_id=1755748379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2920456, -6.2750015, 0)
+material_override = SubResource("StandardMaterial3D_kjgyo")
+mesh = SubResource("BoxMesh_ad7u2")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower30" unique_id=156773436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2920456, 12.713387, 0)
+material_override = SubResource("StandardMaterial3D_8i1w7")
+mesh = SubResource("BoxMesh_8rohf")
+
+[node name="Tower31" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2054542155]
+transform = Transform3D(-0.49295297, 0, 0.870056, 0, 1, 0, -0.870056, 0, -0.49295297, -20.811089, 7.058506, -36.731316)
+material_override = SubResource("StandardMaterial3D_cy7kk")
+mesh = SubResource("BoxMesh_g8ash")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower31" unique_id=1626378661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6989794, -7.770666, 0)
+material_override = SubResource("StandardMaterial3D_3u53h")
+mesh = SubResource("BoxMesh_nhwse")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower31" unique_id=1313253951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6989794, 6.333748, 0)
+material_override = SubResource("StandardMaterial3D_82w6c")
+mesh = SubResource("BoxMesh_jj5u6")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower31" unique_id=866864692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6989794, 9.836824, 0)
+material_override = SubResource("StandardMaterial3D_aagtg")
+mesh = SubResource("BoxMesh_8i7fm")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower31" unique_id=1749931979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6989794, 3.9944992, 0)
+material_override = SubResource("StandardMaterial3D_5vndq")
+mesh = SubResource("BoxMesh_2mlwr")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower31" unique_id=813466022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6989794, 18.295963, 0)
+material_override = SubResource("StandardMaterial3D_k8akq")
+mesh = SubResource("BoxMesh_mxe5h")
+
+[node name="Tower32" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2086616915]
+transform = Transform3D(-0.3047048, 0, 0.9524468, 0, 1, 0, -0.9524468, 0, -0.3047048, -18.598835, 4.844345, -58.136242)
+material_override = SubResource("StandardMaterial3D_n4qyw")
+mesh = SubResource("BoxMesh_p5htb")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower32" unique_id=67431177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0259347, -2.755313, 0)
+material_override = SubResource("StandardMaterial3D_ewn20")
+mesh = SubResource("BoxMesh_5pwex")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower32" unique_id=1768657612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0259347, -0.90948963, 0)
+material_override = SubResource("StandardMaterial3D_jqnni")
+mesh = SubResource("BoxMesh_ngwwl")
+
+[node name="Tower33" type="MeshInstance3D" parent="Decor/Skyline" unique_id=23584079]
+transform = Transform3D(-0.22744915, 0, 0.97378993, 0, 1, 0, -0.97378993, 0, -0.22744915, -10.030636, -3.235094, -42.944645)
+material_override = SubResource("StandardMaterial3D_kgjao")
+mesh = SubResource("BoxMesh_7irun")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower33" unique_id=1151391621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.823494, 4.6551685, 0)
+material_override = SubResource("StandardMaterial3D_xhwec")
+mesh = SubResource("BoxMesh_te5iv")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower33" unique_id=443373994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.823494, -8.126265, 0)
+material_override = SubResource("StandardMaterial3D_x7yhr")
+mesh = SubResource("BoxMesh_1yme3")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower33" unique_id=253134156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.823494, 2.2975378, 0)
+material_override = SubResource("StandardMaterial3D_l0dtv")
+mesh = SubResource("BoxMesh_6raip")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower33" unique_id=219310780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.823494, -5.5475492, 0)
+material_override = SubResource("StandardMaterial3D_0reuk")
+mesh = SubResource("BoxMesh_11n2j")
+
+[node name="Tower34" type="MeshInstance3D" parent="Decor/Skyline" unique_id=817243206]
+transform = Transform3D(-0.10143019, 0, 0.99484265, 0, 1, 0, -0.99484265, 0, -0.10143019, -4.3183846, 1.3024654, -42.355377)
+material_override = SubResource("StandardMaterial3D_2f6t5")
+mesh = SubResource("BoxMesh_wj2cs")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower34" unique_id=62562805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0344062, 0.85054207, 0)
+material_override = SubResource("StandardMaterial3D_q8hlb")
+mesh = SubResource("BoxMesh_gbkud")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower34" unique_id=1422899864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0344062, -8.011541, 0)
+material_override = SubResource("StandardMaterial3D_3qaax")
+mesh = SubResource("BoxMesh_xernt")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower34" unique_id=144078064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0344062, -2.629241, 0)
+material_override = SubResource("StandardMaterial3D_xkw7l")
+mesh = SubResource("BoxMesh_p6ppw")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower34" unique_id=105470147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0344062, 4.1939697, 0)
+material_override = SubResource("StandardMaterial3D_51h5h")
+mesh = SubResource("BoxMesh_u0kb2")
+
+[node name="Tower35" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2095367691]
+transform = Transform3D(0.09205262, 0, 0.9957541, 0, 1, 0, -0.9957541, 0, 0.09205262, 4.1596856, 6.054247, -44.996246)
+material_override = SubResource("StandardMaterial3D_ki557")
+mesh = SubResource("BoxMesh_vywlk")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower35" unique_id=1799537980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9877248, -15.186007, 0)
+material_override = SubResource("StandardMaterial3D_tnpae")
+mesh = SubResource("BoxMesh_4qx8q")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower35" unique_id=788502567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9877248, 16.771849, 0)
+material_override = SubResource("StandardMaterial3D_31enp")
+mesh = SubResource("BoxMesh_mjpcn")
+
+[node name="Tower36" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1721084995]
+transform = Transform3D(0.20674388, 0, 0.9783951, 0, 1, 0, -0.9783951, 0, 0.20674388, 12.469948, -4.694504, -59.012814)
+material_override = SubResource("StandardMaterial3D_qkslr")
+mesh = SubResource("BoxMesh_jwbhb")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower36" unique_id=1853561521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2519932, 4.8509655, 0)
+material_override = SubResource("StandardMaterial3D_xk6ae")
+mesh = SubResource("BoxMesh_n83d8")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower36" unique_id=631173806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2519932, 0.7282448, 0)
+material_override = SubResource("StandardMaterial3D_twa7g")
+mesh = SubResource("BoxMesh_7nmp3")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower36" unique_id=466508978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2519932, 2.2275772, 0)
+material_override = SubResource("StandardMaterial3D_rjda0")
+mesh = SubResource("BoxMesh_pwy33")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower36" unique_id=968422933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2519932, -5.6336527, 0)
+material_override = SubResource("StandardMaterial3D_iklee")
+mesh = SubResource("BoxMesh_6ybxk")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower36" unique_id=1050843433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2519932, 3.0468578, 0)
+material_override = SubResource("StandardMaterial3D_56ejk")
+mesh = SubResource("BoxMesh_cxhve")
+
+[node name="Tower37" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1645106623]
+transform = Transform3D(0.31524697, 0, 0.94900966, 0, 1, 0, -0.94900966, 0, 0.31524697, 18.769463, -6.758673, -56.503033)
+material_override = SubResource("StandardMaterial3D_kk8dm")
+mesh = SubResource("BoxMesh_pbe26")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower37" unique_id=1916460791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.121891, -2.989461, 0)
+material_override = SubResource("StandardMaterial3D_67f6c")
+mesh = SubResource("BoxMesh_cys3f")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower37" unique_id=1635596970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.121891, 6.1842737, 0)
+material_override = SubResource("StandardMaterial3D_5qcyg")
+mesh = SubResource("BoxMesh_cxbja")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower37" unique_id=855271243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.121891, -4.430608, 0)
+material_override = SubResource("StandardMaterial3D_rlloe")
+mesh = SubResource("BoxMesh_y8y08")
+
+[node name="Tower38" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1178635518]
+transform = Transform3D(0.4287443, 0, 0.9034259, 0, 1, 0, -0.9034259, 0, 0.4287443, 24.312788, 6.126562, -51.230545)
+material_override = SubResource("StandardMaterial3D_mmu7v")
+mesh = SubResource("BoxMesh_fe2i6")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower38" unique_id=2139939029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3612814, 13.786797, 0)
+material_override = SubResource("StandardMaterial3D_kfm2a")
+mesh = SubResource("BoxMesh_6nr0j")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower38" unique_id=150293860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3612814, -15.985922, 0)
+material_override = SubResource("StandardMaterial3D_t2jv8")
+mesh = SubResource("BoxMesh_tet21")
+
+[node name="Tower39" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1907242158]
+transform = Transform3D(0.5808018, 0, 0.814045, 0, 1, 0, -0.814045, 0, 0.5808018, 36.95525, -0.67374134, -51.796032)
+material_override = SubResource("StandardMaterial3D_l7dqe")
+mesh = SubResource("BoxMesh_0idfe")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower39" unique_id=404083242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8549457, 0.78532505, 0)
+material_override = SubResource("StandardMaterial3D_574jw")
+mesh = SubResource("BoxMesh_gwtqn")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower39" unique_id=991578144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8549457, -4.5818677, 0)
+material_override = SubResource("StandardMaterial3D_0hy44")
+mesh = SubResource("BoxMesh_lvek8")
+
+[node name="Tower40" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1859808799]
+transform = Transform3D(0.6738612, 0, 0.7388579, 0, 1, 0, -0.7388579, 0, 0.6738612, 33.167797, -6.019109, -36.366974)
+material_override = SubResource("StandardMaterial3D_o8ly6")
+mesh = SubResource("BoxMesh_idikm")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower40" unique_id=2046944447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.174158, 4.544137, 0)
+material_override = SubResource("StandardMaterial3D_6b576")
+mesh = SubResource("BoxMesh_srx5s")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower40" unique_id=233682838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.174158, 6.040842, 0)
+material_override = SubResource("StandardMaterial3D_evkry")
+mesh = SubResource("BoxMesh_c53ja")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower40" unique_id=1340133070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.174158, 4.960103, 0)
+material_override = SubResource("StandardMaterial3D_0ecwh")
+mesh = SubResource("BoxMesh_1n8u4")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower40" unique_id=1306911631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.174158, -1.6335177, 0)
+material_override = SubResource("StandardMaterial3D_t6fep")
+mesh = SubResource("BoxMesh_lqg26")
+
+[node name="Win4" type="MeshInstance3D" parent="Decor/Skyline/Tower40" unique_id=140064239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.174158, 7.038542, 0)
+material_override = SubResource("StandardMaterial3D_kbfbs")
+mesh = SubResource("BoxMesh_pwbuf")
+
+[node name="Tower41" type="MeshInstance3D" parent="Decor/Skyline" unique_id=47002486]
+transform = Transform3D(0.7738004, 0, 0.6334295, 0, 1, 0, -0.6334295, 0, 0.7738004, 43.27019, 6.6970844, -35.420784)
+material_override = SubResource("StandardMaterial3D_ye1lw")
+mesh = SubResource("BoxMesh_i5fwu")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower41" unique_id=1635853343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0110927, -4.3530455, 0)
+material_override = SubResource("StandardMaterial3D_2otdu")
+mesh = SubResource("BoxMesh_dw1jh")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower41" unique_id=1417570744]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0110927, -13.568384, 0)
+material_override = SubResource("StandardMaterial3D_h7u1d")
+mesh = SubResource("BoxMesh_n3f10")
+
+[node name="Tower42" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1568373262]
+transform = Transform3D(0.84044075, 0, 0.5419035, 0, 1, 0, -0.5419035, 0, 0.84044075, 44.96156, -6.0492578, -28.99052)
+material_override = SubResource("StandardMaterial3D_iuc1m")
+mesh = SubResource("BoxMesh_cv0ao")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower42" unique_id=1199554774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2168648, -5.316899, 0)
+material_override = SubResource("StandardMaterial3D_5xyig")
+mesh = SubResource("BoxMesh_kf23c")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower42" unique_id=1737694689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2168648, 6.3932943, 0)
+material_override = SubResource("StandardMaterial3D_huu2p")
+mesh = SubResource("BoxMesh_afwcr")
+
+[node name="Tower43" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1574795638]
+transform = Transform3D(0.920611, 0, 0.39048088, 0, 1, 0, -0.39048088, 0, 0.920611, 44.719822, -0.08292389, -18.968094)
+material_override = SubResource("StandardMaterial3D_gbb8o")
+mesh = SubResource("BoxMesh_d15rf")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower43" unique_id=588469424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.06632, -4.342748, 0)
+material_override = SubResource("StandardMaterial3D_gmnmr")
+mesh = SubResource("BoxMesh_xbsxm")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower43" unique_id=927707875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.06632, 0.17583752, 0)
+material_override = SubResource("StandardMaterial3D_7h6nl")
+mesh = SubResource("BoxMesh_7j1dl")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower43" unique_id=1139189256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.06632, 4.3019953, 0)
+material_override = SubResource("StandardMaterial3D_ve26f")
+mesh = SubResource("BoxMesh_bemfd")
+
+[node name="Win3" type="MeshInstance3D" parent="Decor/Skyline/Tower43" unique_id=32568696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.06632, -8.261114, 0)
+material_override = SubResource("StandardMaterial3D_ndqih")
+mesh = SubResource("BoxMesh_7ifqa")
+
+[node name="Tower44" type="MeshInstance3D" parent="Decor/Skyline" unique_id=1637271631]
+transform = Transform3D(0.97004235, 0, 0.24293582, 0, 1, 0, -0.24293582, 0, 0.97004235, 53.3145, -2.5619402, -13.352002)
+material_override = SubResource("StandardMaterial3D_03i01")
+mesh = SubResource("BoxMesh_yy8iq")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower44" unique_id=578272021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5316658, 8.803957, 0)
+material_override = SubResource("StandardMaterial3D_7hsvk")
+mesh = SubResource("BoxMesh_ml5uu")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower44" unique_id=840119865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5316658, 5.8319883, 0)
+material_override = SubResource("StandardMaterial3D_p7rh4")
+mesh = SubResource("BoxMesh_ef17o")
+
+[node name="Win2" type="MeshInstance3D" parent="Decor/Skyline/Tower44" unique_id=832989141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5316658, 8.869122, 0)
+material_override = SubResource("StandardMaterial3D_xa81o")
+mesh = SubResource("BoxMesh_jnmcf")
+
+[node name="Tower45" type="MeshInstance3D" parent="Decor/Skyline" unique_id=2092138756]
+transform = Transform3D(0.9928666, 0, 0.119230926, 0, 1, 0, -0.119230926, 0, 0.9928666, 52.272434, 1.8634081, -6.2772684)
+material_override = SubResource("StandardMaterial3D_u2xpd")
+mesh = SubResource("BoxMesh_7rfyu")
+
+[node name="Win0" type="MeshInstance3D" parent="Decor/Skyline/Tower45" unique_id=2017866925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5068166, 3.0329037, 0)
+material_override = SubResource("StandardMaterial3D_4lq8n")
+mesh = SubResource("BoxMesh_qy6lg")
+
+[node name="Win1" type="MeshInstance3D" parent="Decor/Skyline/Tower45" unique_id=218586739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5068166, -1.0304699, 0)
+material_override = SubResource("StandardMaterial3D_hq6yo")
+mesh = SubResource("BoxMesh_djuys")
+
+[node name="Signs" type="Node3D" parent="Decor" unique_id=1800125252]
+
+[node name="Sign0" type="Node3D" parent="Decor/Signs" unique_id=2073860100]
+transform = Transform3D(0.792624, 0, 0.60971075, 0, 1, 0, -0.60971075, 0, 0.792624, -15, 0, -19.5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign0" unique_id=58145552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_1yb2f")
+mesh = SubResource("BoxMesh_x6q46")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign0" unique_id=620290337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(0, 1.9843137, 1.4494119, 2.2)
+outline_modulate = Color(0, 0.36078432, 0.26352942, 0.4)
+text = "SVL"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign0" unique_id=897605675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0, 0.9019608, 0.65882355, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign1" type="Node3D" parent="Decor/Signs" unique_id=145729048]
+transform = Transform3D(0.9686639, 0, 0.24837533, 0, 1, 0, -0.24837533, 0, 0.9686639, -5, 0, -19.5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign1" unique_id=668099222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_7jws2")
+mesh = SubResource("BoxMesh_fnt8i")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign1" unique_id=199011854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(2.0447059, 0.96627456, 1.4407843, 2.2)
+outline_modulate = Color(0.37176472, 0.17568628, 0.2619608, 0.4)
+text = "LIVE"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign1" unique_id=1538845586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0.92941177, 0.4392157, 0.654902, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign2" type="Node3D" parent="Decor/Signs" unique_id=1100833075]
+transform = Transform3D(0.9686639, 0, -0.24837533, 0, 1, 0, 0.24837533, 0, 0.9686639, 5, 0, -19.5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign2" unique_id=2000086380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_w4xl1")
+mesh = SubResource("BoxMesh_t5he2")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign2" unique_id=1992787950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(0.5090196, 1.1215687, 2.122353, 2.2)
+outline_modulate = Color(0.09254902, 0.20392159, 0.38588235, 0.4)
+text = "RIOT"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign2" unique_id=594743400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0.23137255, 0.50980395, 0.9647059, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign3" type="Node3D" parent="Decor/Signs" unique_id=1236754954]
+transform = Transform3D(0.792624, 0, -0.60971075, 0, 1, 0, 0.60971075, 0, 0.792624, 15, 0, -19.5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign3" unique_id=1330644260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_2guny")
+mesh = SubResource("BoxMesh_87nsk")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign3" unique_id=995480055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(1.4494119, 0.73333335, 2.1309805, 2.2)
+outline_modulate = Color(0.26352942, 0.13333334, 0.387451, 0.4)
+text = "夜"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign3" unique_id=64797181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0.65882355, 0.33333334, 0.96862745, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign4" type="Node3D" parent="Decor/Signs" unique_id=1521330861]
+transform = Transform3D(0.19241442, 0, 0.98131377, 0, 1, 0, -0.98131377, 0, 0.19241442, -25.5, 0, -5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign4" unique_id=576720269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_if1sb")
+mesh = SubResource("BoxMesh_cym7i")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign4" unique_id=1474980626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(0, 1.9843137, 1.4494119, 2.2)
+outline_modulate = Color(0, 0.36078432, 0.26352942, 0.4)
+text = "V"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign4" unique_id=2057516959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0, 0.9019608, 0.65882355, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign5" type="Node3D" parent="Decor/Signs" unique_id=1540303919]
+transform = Transform3D(-0.1924145, 0, -0.98131377, 0, 1, 0, 0.98131377, 0, -0.1924145, 25.5, 0, 5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign5" unique_id=62237334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_glhbk")
+mesh = SubResource("BoxMesh_2gqwt")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign5" unique_id=1321246289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(2.0447059, 0.96627456, 1.4407843, 2.2)
+outline_modulate = Color(0.37176472, 0.17568628, 0.2619608, 0.4)
+text = "音"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign5" unique_id=226737661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0.92941177, 0.4392157, 0.654902, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign6" type="Node3D" parent="Decor/Signs" unique_id=1151925404]
+transform = Transform3D(-0.92516863, 0, 0.37955636, 0, 1, 0, -0.37955636, 0, -0.92516863, -8, 0, 19.5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign6" unique_id=1148035611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_3yc1l")
+mesh = SubResource("BoxMesh_n4d50")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign6" unique_id=660621289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(0.5090196, 1.1215687, 2.122353, 2.2)
+outline_modulate = Color(0.09254902, 0.20392159, 0.38588235, 0.4)
+text = "LUNA"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign6" unique_id=1532716596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0.23137255, 0.50980395, 0.9647059, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Sign7" type="Node3D" parent="Decor/Signs" unique_id=1081900706]
+transform = Transform3D(-0.92516863, 0, -0.37955636, 0, 1, 0, 0.37955636, 0, -0.92516863, 8, 0, 19.5)
+
+[node name="Post" type="MeshInstance3D" parent="Decor/Signs/Sign7" unique_id=1177508809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+material_override = SubResource("StandardMaterial3D_who0r")
+mesh = SubResource("BoxMesh_li78j")
+
+[node name="Text" type="Label3D" parent="Decor/Signs/Sign7" unique_id=252023765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.4, 0)
+pixel_size = 0.016
+modulate = Color(1.4494119, 0.73333335, 2.1309805, 2.2)
+outline_modulate = Color(0.26352942, 0.13333334, 0.387451, 0.4)
+text = "SKYLER"
+font_size = 220
+outline_size = 24
+
+[node name="Glow" type="OmniLight3D" parent="Decor/Signs/Sign7" unique_id=1415820964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 1.5)
+light_color = Color(0.65882355, 0.33333334, 0.96862745, 1)
+light_energy = 1.1
+omni_range = 11.0
+
+[node name="Clutter" type="Node3D" parent="Decor" unique_id=199403227]
+
+[node name="AC0" type="MeshInstance3D" parent="Decor/Clutter" unique_id=1699881379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.5, 0.5145039, -15.5)
+material_override = SubResource("StandardMaterial3D_adhfx")
+mesh = SubResource("BoxMesh_idmer")
+
+[node name="AC1" type="MeshInstance3D" parent="Decor/Clutter" unique_id=2055861571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.49188036, -15.8)
+material_override = SubResource("StandardMaterial3D_6s7al")
+mesh = SubResource("BoxMesh_blcug")
+
+[node name="AC2" type="MeshInstance3D" parent="Decor/Clutter" unique_id=886256310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.5767404, -15.7)
+material_override = SubResource("StandardMaterial3D_sfi48")
+mesh = SubResource("BoxMesh_uwyu2")
+
+[node name="AC3" type="MeshInstance3D" parent="Decor/Clutter" unique_id=1367722372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 0.6663692, -14)
+material_override = SubResource("StandardMaterial3D_dc23c")
+mesh = SubResource("BoxMesh_734up")
+
+[node name="AC4" type="MeshInstance3D" parent="Decor/Clutter" unique_id=660057100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0.54935366, 6)
+material_override = SubResource("StandardMaterial3D_urdsk")
+mesh = SubResource("BoxMesh_yeix4")
+
+[node name="AC5" type="MeshInstance3D" parent="Decor/Clutter" unique_id=1659557574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 0.7238758, 2)
+material_override = SubResource("StandardMaterial3D_8i4sj")
+mesh = SubResource("BoxMesh_ajvsb")
+
+[node name="AC6" type="MeshInstance3D" parent="Decor/Clutter" unique_id=945143137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0.7779869, 16)
+material_override = SubResource("StandardMaterial3D_hocjy")
+mesh = SubResource("BoxMesh_t3c8w")
+
+[node name="AC7" type="MeshInstance3D" parent="Decor/Clutter" unique_id=1157964623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0.64860094, 16)
+material_override = SubResource("StandardMaterial3D_q1be5")
+mesh = SubResource("BoxMesh_rio1d")
+
+[node name="WaterTank0" type="MeshInstance3D" parent="Decor/Clutter" unique_id=884266573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 1.6, 12.5)
+material_override = SubResource("StandardMaterial3D_eq8j8")
+mesh = SubResource("CylinderMesh_4rv1l")
+
+[node name="WaterTank1" type="MeshInstance3D" parent="Decor/Clutter" unique_id=299599076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.5, 1.6, 12.5)
+material_override = SubResource("StandardMaterial3D_mffmf")
+mesh = SubResource("CylinderMesh_ul73f")
+
+[node name="AntennaMast" type="MeshInstance3D" parent="Decor/Clutter" unique_id=1569868519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 5.5, -8)
+material_override = SubResource("StandardMaterial3D_2bcen")
+mesh = SubResource("BoxMesh_qkcrn")
+
+[node name="AntennaBeacon" type="OmniLight3D" parent="Decor/Clutter" unique_id=1780066166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 11.2, -8)
+light_color = Color(1, 0.16470589, 0.2901961, 1)
+light_energy = 3.0
+omni_range = 9.0
+
+[node name="Props" type="Node3D" parent="Decor" unique_id=1092414114]
+
+[node name="Amp0" type="Node3D" parent="Decor/Props" unique_id=1490087427]
+transform = Transform3D(-0.58123815, 0, -0.8137335, 0, 1, 0, 0.8137335, 0, -0.58123815, -21, 0, -15)
+script = ExtResource("2_7xfyl")
+glb_path = "res://assets/models/props/prop_svl_amp_flag.glb"
+height = 3.6
+
+[node name="Amp1" type="Node3D" parent="Decor/Props" unique_id=560147213]
+transform = Transform3D(-0.58123815, 0, 0.8137335, 0, 1, 0, -0.8137335, 0, -0.58123815, 21, 0, -15)
+script = ExtResource("2_7xfyl")
+glb_path = "res://assets/models/props/prop_svl_amp_flag.glb"
+height = 3.6
+
+[node name="Amp2" type="Node3D" parent="Decor/Props" unique_id=954870718]
+transform = Transform3D(0.5812382, 0, -0.81373346, 0, 1, 0, 0.81373346, 0, 0.5812382, -21, 0, 15)
+script = ExtResource("2_7xfyl")
+glb_path = "res://assets/models/props/prop_svl_amp_flag.glb"
+height = 3.6
+
+[node name="Amp3" type="Node3D" parent="Decor/Props" unique_id=121106912]
+transform = Transform3D(0.5812382, 0, 0.81373346, 0, 1, 0, -0.81373346, 0, 0.5812382, 21, 0, 15)
+script = ExtResource("2_7xfyl")
+glb_path = "res://assets/models/props/prop_svl_amp_flag.glb"
+height = 3.6

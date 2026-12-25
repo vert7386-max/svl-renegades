@@ -6,6 +6,10 @@ on:
     branches:
       - main
       - master
+    paths:
+      - 'game/**'
+      - 'desktop/**'
+      - '.github/workflows/build-desktop.yml'
     tags:
       - 'v*'
 

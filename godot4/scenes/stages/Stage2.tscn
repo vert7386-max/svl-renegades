@@ -1,0 +1,246 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/StageLayout.gd" id="1_yhql2"]
+[ext_resource type="Script" path="res://scripts/StageSanctuary.gd" id="2_28m4e"]
+[ext_resource type="Shader" path="res://shaders/svl_vinyl.gdshader" id="3_28p5g"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4c34v"]
+render_priority = 0
+shader = ExtResource("3_28p5g")
+shader_parameter/base_color = null
+shader_parameter/glow_a = null
+shader_parameter/glow_b = null
+shader_parameter/label_color = null
+shader_parameter/label_radius = null
+shader_parameter/disc_radius = 23.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_4c3gf"]
+top_radius = 23.0
+bottom_radius = 23.0
+height = 0.6
+radial_segments = 96
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kr7jf"]
+albedo_color = Color(0.6039216, 0.6431373, 0.76862746, 1)
+metallic = 0.9
+roughness = 0.25
+
+[sub_resource type="BoxMesh" id="BoxMesh_lboxe"]
+size = Vector3(15, 0.4, 0.55)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fo2f2"]
+albedo_color = Color(0.0627451, 0.07450981, 0.11764706, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k22i4"]
+size = Vector3(1.6, 0.5, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_esx3f"]
+top_radius = 1.4
+bottom_radius = 1.4
+height = 4.0
+
+[node name="Stage2VinylStage" type="Node3D" unique_id=1653492542]
+script = ExtResource("1_yhql2")
+stage_title = "巨型黑胶舞台"
+background_color = Color(0.039215688, 0.015686275, 0.08627451, 1)
+ambient_color = Color(0.101960786, 0.0627451, 0.1882353, 1)
+fog_color = Color(0.050980393, 0.023529412, 0.09411765, 1)
+volumetric_fog_color = Color(0.47843137, 0.22745098, 0.6039216, 1)
+glow_intensity = 0.95
+key_light_energy = 1.0
+spot_energy = 2.6
+rain = false
+lightning = false
+spectrum_bars = true
+floating_notes = true
+
+[node name="Bounds" type="Node3D" parent="." unique_id=1435301009]
+
+[node name="P00" type="Marker3D" parent="Bounds" unique_id=1029433978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.8, 0, 0)
+gizmo_extents = 0.8
+
+[node name="P01" type="Marker3D" parent="Bounds" unique_id=143676697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.057182, 0, 5.6422553)
+gizmo_extents = 0.8
+
+[node name="P02" type="Marker3D" parent="Bounds" unique_id=993506118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.879354, 0, 10.9)
+gizmo_extents = 0.8
+
+[node name="P03" type="Marker3D" parent="Bounds" unique_id=855683147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.4149275, 0, 15.4149275)
+gizmo_extents = 0.8
+
+[node name="P04" type="Marker3D" parent="Bounds" unique_id=1103563073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.9, 0, 18.879354)
+gizmo_extents = 0.8
+
+[node name="P05" type="Marker3D" parent="Bounds" unique_id=302682091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6422553, 0, 21.057182)
+gizmo_extents = 0.8
+
+[node name="P06" type="Marker3D" parent="Bounds" unique_id=1093990308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3348209e-15, 0, 21.8)
+gizmo_extents = 0.8
+
+[node name="P07" type="Marker3D" parent="Bounds" unique_id=1464857800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6422553, 0, 21.057182)
+gizmo_extents = 0.8
+
+[node name="P08" type="Marker3D" parent="Bounds" unique_id=1579065664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.9, 0, 18.879354)
+gizmo_extents = 0.8
+
+[node name="P09" type="Marker3D" parent="Bounds" unique_id=803796430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.4149275, 0, 15.4149275)
+gizmo_extents = 0.8
+
+[node name="P10" type="Marker3D" parent="Bounds" unique_id=785421634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.879354, 0, 10.9)
+gizmo_extents = 0.8
+
+[node name="P11" type="Marker3D" parent="Bounds" unique_id=1108341496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.057182, 0, 5.6422553)
+gizmo_extents = 0.8
+
+[node name="P12" type="Marker3D" parent="Bounds" unique_id=1803093039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.8, 0, 2.6696418e-15)
+gizmo_extents = 0.8
+
+[node name="P13" type="Marker3D" parent="Bounds" unique_id=224279341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.057182, 0, -5.6422553)
+gizmo_extents = 0.8
+
+[node name="P14" type="Marker3D" parent="Bounds" unique_id=1324387635]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.879354, 0, -10.9)
+gizmo_extents = 0.8
+
+[node name="P15" type="Marker3D" parent="Bounds" unique_id=554207367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.4149275, 0, -15.4149275)
+gizmo_extents = 0.8
+
+[node name="P16" type="Marker3D" parent="Bounds" unique_id=866936515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.9, 0, -18.879354)
+gizmo_extents = 0.8
+
+[node name="P17" type="Marker3D" parent="Bounds" unique_id=1393164857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6422553, 0, -21.057182)
+gizmo_extents = 0.8
+
+[node name="P18" type="Marker3D" parent="Bounds" unique_id=727160332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0044626e-15, 0, -21.8)
+gizmo_extents = 0.8
+
+[node name="P19" type="Marker3D" parent="Bounds" unique_id=1215735144]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6422553, 0, -21.057182)
+gizmo_extents = 0.8
+
+[node name="P20" type="Marker3D" parent="Bounds" unique_id=147232183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.9, 0, -18.879354)
+gizmo_extents = 0.8
+
+[node name="P21" type="Marker3D" parent="Bounds" unique_id=78388251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.4149275, 0, -15.4149275)
+gizmo_extents = 0.8
+
+[node name="P22" type="Marker3D" parent="Bounds" unique_id=815364899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.879354, 0, -10.9)
+gizmo_extents = 0.8
+
+[node name="P23" type="Marker3D" parent="Bounds" unique_id=1467029060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.057182, 0, -5.6422553)
+gizmo_extents = 0.8
+
+[node name="PlayerStart" type="Marker3D" parent="." unique_id=81326394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+gizmo_extents = 0.8
+
+[node name="EnemySpawns" type="Node3D" parent="." unique_id=951371489]
+
+[node name="S00" type="Marker3D" parent="EnemySpawns" unique_id=570217957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.428629, 0, 4.3703694)
+gizmo_extents = 0.8
+
+[node name="S01" type="Marker3D" parent="EnemySpawns" unique_id=388959189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.042426, 0, 11.999166)
+gizmo_extents = 0.8
+
+[node name="S02" type="Marker3D" parent="EnemySpawns" unique_id=612889153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.429464, 0, 16.412796)
+gizmo_extents = 0.8
+
+[node name="S03" type="Marker3D" parent="EnemySpawns" unique_id=548164686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.3703694, 0, 16.428629)
+gizmo_extents = 0.8
+
+[node name="S04" type="Marker3D" parent="EnemySpawns" unique_id=241406653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.999166, 0, 12.042426)
+gizmo_extents = 0.8
+
+[node name="S05" type="Marker3D" parent="EnemySpawns" unique_id=900066228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.412796, 0, 4.429464)
+gizmo_extents = 0.8
+
+[node name="S06" type="Marker3D" parent="EnemySpawns" unique_id=1622848057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.428629, 0, -4.3703694)
+gizmo_extents = 0.8
+
+[node name="S07" type="Marker3D" parent="EnemySpawns" unique_id=1964314238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.042426, 0, -11.999166)
+gizmo_extents = 0.8
+
+[node name="S08" type="Marker3D" parent="EnemySpawns" unique_id=753364757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.429464, 0, -16.412796)
+gizmo_extents = 0.8
+
+[node name="S09" type="Marker3D" parent="EnemySpawns" unique_id=1270065888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3703694, 0, -16.428629)
+gizmo_extents = 0.8
+
+[node name="S10" type="Marker3D" parent="EnemySpawns" unique_id=485213100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.999166, 0, -12.042426)
+gizmo_extents = 0.8
+
+[node name="S11" type="Marker3D" parent="EnemySpawns" unique_id=1025718869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.412796, 0, -4.429464)
+gizmo_extents = 0.8
+
+[node name="BossSpawn" type="Marker3D" parent="." unique_id=471184790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14)
+gizmo_extents = 0.8
+
+[node name="Sanctuary" type="Marker3D" parent="." unique_id=550100733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.5)
+script = ExtResource("2_28m4e")
+
+[node name="Decor" type="Node3D" parent="." unique_id=107998623]
+
+[node name="VinylDisc" type="MeshInstance3D" parent="Decor" unique_id=999339279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3, 0)
+material_override = SubResource("ShaderMaterial_4c34v")
+mesh = SubResource("CylinderMesh_4c3gf")
+
+[node name="Tonearm" type="Node3D" parent="Decor" unique_id=1483133629]
+transform = Transform3D(0.96105546, 0, 0.27635565, 0, 1, 0, -0.27635565, 0, 0.96105546, 35, 3.2, 9)
+
+[node name="Arm" type="MeshInstance3D" parent="Decor/Tonearm" unique_id=809570204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, 0)
+material_override = SubResource("StandardMaterial3D_kr7jf")
+mesh = SubResource("BoxMesh_lboxe")
+
+[node name="Head" type="MeshInstance3D" parent="Decor/Tonearm" unique_id=1456888685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.4, -0.2, 0)
+material_override = SubResource("StandardMaterial3D_fo2f2")
+mesh = SubResource("BoxMesh_k22i4")
+
+[node name="Counterweight" type="MeshInstance3D" parent="Decor/Tonearm" unique_id=118335087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
+material_override = SubResource("StandardMaterial3D_kr7jf")
+mesh = SubResource("CylinderMesh_esx3f")
+
+[node name="NeedleLight" type="OmniLight3D" parent="Decor/Tonearm" unique_id=1693530802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.4, -0.8, 0)
+light_color = Color(1, 0.23921569, 0.43137255, 1)
+light_energy = 3.0
+omni_range = 7.0
